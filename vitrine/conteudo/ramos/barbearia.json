@@ -1,0 +1,137 @@
+{
+  "nome": "Barbearia",
+  "situacao": "aberto",
+  "ordem": 1,
+  "titulo": "Sites prontos para barbearia",
+  "apresentacao": "Escolha um modelo. A gente coloca o nome, as fotos e os preços da sua barbearia e publica.",
+  "descricaoGoogle": "Modelos de site para barbearia, com preços, horário, endereço e WhatsApp. Veja cada um funcionando e escolha o que combina com a sua.",
+  "mensagem": "Oi! Vi os sites para barbearia da {marca} e quero saber mais.",
+  "mensagemModelo": "Oi! Vi o modelo {modelo}, da {marca}, e quero um site assim para a minha barbearia.",
+  "emTodos": [
+    "Preços dos serviços",
+    "Horário, com aviso de aberto ou fechado",
+    "Endereço com mapa",
+    "Botão do WhatsApp"
+  ],
+  "muda": {
+    "titulo": "Mesmo modelo, outra barbearia",
+    "texto": "O modelo é só a base. Entram o seu nome, a sua cor, as suas fotos, os seus preços, a sua equipe e o seu endereço.",
+    "antes": "O modelo",
+    "depois": "Personalizado",
+    "modelo": "regua",
+    "fotos": "exemplo-barbearia",
+    "cor": "#3f9dff"
+  },
+  "passos": {
+    "titulo": "Como funciona",
+    "texto": "Você resolve tudo pelo WhatsApp. A conversa abaixo é um exemplo.",
+    "lista": [
+      {
+        "titulo": "Escolha o modelo",
+        "texto": "Abra cada um no celular e veja qual tem a cara da sua barbearia.",
+        "conversa": [
+          {
+            "de": "cliente",
+            "texto": "Oi! Vi o modelo {modelo}, da {marca}, e quero um site assim para a minha barbearia."
+          }
+        ]
+      },
+      {
+        "titulo": "Mande o que é seu",
+        "texto": "Nome, fotos do lugar e dos cortes, preços, horário e endereço.",
+        "conversa": [
+          {
+            "de": "cliente",
+            "fotos": [
+              "conversa-1",
+              "conversa-2",
+              "conversa-3"
+            ],
+            "texto": "Barbearia do Beto, no Jardim Alvorada. Degradê 50, barba 40. Abre de terça a sábado."
+          }
+        ]
+      },
+      {
+        "titulo": "Confira antes de publicar",
+        "texto": "A gente monta e manda para você olhar. Só vai para o ar depois do seu ok.",
+        "conversa": [
+          {
+            "de": "nos",
+            "texto": "Beto, ficou assim. Olha no celular e me diz."
+          },
+          {
+            "de": "cliente",
+            "texto": "Ficou a cara da barbearia. Pode publicar!"
+          }
+        ]
+      },
+      {
+        "titulo": "Mudou o preço? Avise",
+        "texto": "Você manda mensagem e a gente atualiza o site.",
+        "conversa": [
+          {
+            "de": "cliente",
+            "texto": "O degradê agora é 55."
+          },
+          {
+            "de": "nos",
+            "texto": "Pronto, já está no site."
+          }
+        ]
+      }
+    ]
+  },
+  "preco": {
+    "titulo": "Quanto custa",
+    "igual": "O valor é o mesmo para qualquer modelo.",
+    "entrada": {
+      "titulo": "Entrada",
+      "quando": "Uma vez só",
+      "inclui": [
+        "Site montado com o que é seu",
+        "Publicação na internet"
+      ]
+    },
+    "mensalidade": {
+      "titulo": "Mensalidade",
+      "quando": "Todo mês",
+      "inclui": [
+        "Site no ar, com hospedagem",
+        "Pequenas mudanças, como preço, foto e horário"
+      ]
+    }
+  },
+  "perguntas": {
+    "titulo": "Dúvidas",
+    "lista": [
+      {
+        "p": "Essas barbearias existem?",
+        "r": "Não. Os nomes, as pessoas, os preços e as avaliações são inventados para mostrar o modelo funcionando. No seu site entram os seus."
+      },
+      {
+        "p": "Outra barbearia pode ter o mesmo modelo?",
+        "r": "Pode, mas o site dela não fica igual ao seu. Nome, cor, fotos e textos mudam em cada um."
+      },
+      {
+        "p": "O cliente consegue marcar horário pelo site?",
+        "r": "No modelo Jacarandá, ele escolhe serviço, barbeiro, dia e hora, e o pedido chega pronto no seu WhatsApp. O horário só vale depois que você confirmar na conversa."
+      },
+      {
+        "p": "Dá para receber pagamento pelo site?",
+        "r": "Não. O site mostra os preços, e o cliente paga na barbearia, como já faz hoje."
+      },
+      {
+        "p": "Preciso de fotos profissionais?",
+        "r": "Não. Fotos de celular servem, com boa luz e bem de perto. Quem aparecer na foto precisa autorizar."
+      }
+    ]
+  },
+  "fechamento": {
+    "titulo": "Já escolheu o seu?",
+    "texto": "Toque no modelo. A mensagem já sai com o nome dele.",
+    "noModelo": {
+      "titulo": "Quer um site como o {modelo}?",
+      "texto": "A mensagem já vai com o nome do modelo."
+    }
+  }
+}

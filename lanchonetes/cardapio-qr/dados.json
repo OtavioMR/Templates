@@ -1,0 +1,280 @@
+{
+  "demonstracao": true,
+  "nome": "Esquina 42",
+  "subtitulo": "Cardápio da mesa",
+  "avisoCozinha": "Cozinha aberta até 22h30 (sex e sáb até 23h30)",
+  "sitePrincipal": "../template 2/index.html",
+  "wifi": {
+    "rede": "Esquina42_Clientes",
+    "senha": "disponivel-no-balcao"
+  },
+  "pagamento": "Pix, dinheiro, débito, crédito, vale-refeição e vale-alimentação.",
+  "alergenicos": "Tem restrição alimentar ou alergia a glúten, lactose ou amendoim? Avise o atendente antes de fazer o pedido.",
+  "avisoLista": "Lista de apoio para mostrar ao atendente ou pedir no balcão. Este cardápio digital não envia pedido automático nem cobra pelo celular.",
+  "whatsapp": "",
+  "destaquesMesa": [
+    {
+      "id": "duplo-chapa",
+      "foto": "x-duplo.jpg",
+      "largura": 1400,
+      "altura": 1163,
+      "nome": "Duplo da Chapa",
+      "preco": 34,
+      "detalhe": "Dois discos 110g, duplo cheddar, picles e molho especial.",
+      "alt": "Hambúrguer duplo na chapa com cheddar, picles e salada fresca"
+    },
+    {
+      "id": "combo-prensado",
+      "foto": "prensado-cha.jpg",
+      "largura": 1400,
+      "altura": 933,
+      "nome": "Combo Prensado + Chá",
+      "preco": 35,
+      "detalhe": "Prensado na chapa, fritas individuais e chá gelado com limão.",
+      "alt": "Lanche prensado acompanhado de batatas fritas e chá gelado"
+    },
+    {
+      "id": "aneis-cebola",
+      "foto": "aneis-cebola.jpg",
+      "largura": 1400,
+      "altura": 933,
+      "nome": "Anéis de Cebola",
+      "preco": 22,
+      "detalhe": "Porção crocante servida quente para dividir na mesa.",
+      "alt": "Anéis de cebola dourados servidos em recipiente de inox"
+    },
+    {
+      "id": "suco-laranja",
+      "foto": "suco-laranja.jpg",
+      "largura": 1200,
+      "altura": 1800,
+      "nome": "Suco de Laranja 400 ml",
+      "preco": 11,
+      "detalhe": "Espremido na hora, sem açúcar adicionado.",
+      "alt": "Copo alto de suco de laranja natural com rodela de fruta"
+    }
+  ],
+  "categorias": [
+    {
+      "id": "xlanches",
+      "nome": "X-Lanches",
+      "itens": [
+        {
+          "id": "x-salada",
+          "nome": "X-Salada da Esquina",
+          "preco": 25,
+          "detalhe": "Hambúrguer bovino 130g, queijo prato derretido, alface americana, tomate maduro e maionese da casa.",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "x-bacon",
+          "nome": "X-Bacon Crocante",
+          "preco": 29,
+          "detalhe": "Hambúrguer 130g, queijo prato, tiras de bacon dourado na chapa, tomate e alface no pão com gergelim.",
+          "foto": "x-bacon.jpg",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "duplo-chapa",
+          "nome": "Duplo da Chapa",
+          "preco": 34,
+          "detalhe": "Dois hambúrgueres de 110g, duplo cheddar, picles, cebola fina, tomate e molho especial.",
+          "foto": "x-duplo.jpg",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "x-egg",
+          "nome": "X-Egg Completo",
+          "preco": 27,
+          "detalhe": "Hambúrguer 130g, ovo frito na chapa, queijo prato, alface, tomate e maionese verde.",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "x-tudo",
+          "nome": "X-Tudo da Casa",
+          "preco": 36,
+          "detalhe": "Hambúrguer 150g, bacon, presunto, queijo prato, ovo, milho, salada fresca e molho da casa.",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "x-grao",
+          "nome": "X-Grão Vegetariano",
+          "preco": 28,
+          "detalhe": "Hambúrguer artesanal de grão-de-bico com ervas, queijo prato, rúcula, tomate e maionese de alho.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        }
+      ]
+    },
+    {
+      "id": "prensados",
+      "nome": "Prensados",
+      "itens": [
+        {
+          "id": "misto-quente",
+          "nome": "Misto Quente de Forma",
+          "preco": 14,
+          "detalhe": "Pão de forma artesanal tostado na manteiga com presunto magro e queijo prato derretido.",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "prensado-frango",
+          "nome": "Prensado de Frango com Requeijão",
+          "preco": 22,
+          "detalhe": "Frango desfiado temperado, requeijão cremoso, tomate picado e orégano no pão tostado.",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "bauru",
+          "nome": "Bauru Tradicional",
+          "preco": 24,
+          "detalhe": "Rosbife fatiado fino, mistura de queijos derretidos, tomate e picles no pão francês crocante.",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "queijo-quente",
+          "nome": "Queijo Quente com Tomate Seco",
+          "preco": 19,
+          "detalhe": "Queijo minas padrão e muçarela derretidos com tomate seco e manjericão fresco.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        }
+      ]
+    },
+    {
+      "id": "combos",
+      "nome": "Combos",
+      "itens": [
+        {
+          "id": "combo-xsalada",
+          "nome": "Combo X-Salada + Fritas + Lata",
+          "preco": 38,
+          "detalhe": "X-Salada da Esquina, porção individual de batata frita e refrigerante lata 350 ml.",
+          "foto": "combo-prato.jpg",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "combo-prensado",
+          "nome": "Combo Prensado + Fritas + Chá Gelado",
+          "preco": 35,
+          "detalhe": "Prensado de Frango ou Bauru, batata frita individual, molho verde e chá gelado com limão.",
+          "foto": "prensado-cha.jpg",
+          "vegetariano": false,
+          "nota": ""
+        },
+        {
+          "id": "combo-duplo",
+          "nome": "Combo Duplo + Anéis + Suco 400 ml",
+          "preco": 52,
+          "detalhe": "Duplo da Chapa, porção individual de anéis de cebola e suco natural da fruta.",
+          "vegetariano": false,
+          "nota": ""
+        }
+      ]
+    },
+    {
+      "id": "porcoes",
+      "nome": "Porções",
+      "itens": [
+        {
+          "id": "batata-ind",
+          "nome": "Batata Frita Individual",
+          "preco": 15,
+          "detalhe": "Batata palito sequinha frita na hora com ketchup artesanal.",
+          "foto": "batata-cesta.jpg",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        },
+        {
+          "id": "batata-grande",
+          "nome": "Batata Frita Grande",
+          "preco": 28,
+          "detalhe": "Porção generosa acompanhada de dois potes de maionese da casa.",
+          "vegetariano": true,
+          "nota": "Sem carne, serve 2 a 3 pessoas"
+        },
+        {
+          "id": "aneis-cebola",
+          "nome": "Anéis de Cebola Empanados",
+          "preco": 22,
+          "detalhe": "Cebola fresca empanada em massa leve e servida quente.",
+          "foto": "aneis-cebola.jpg",
+          "vegetariano": true,
+          "nota": "Sem carne, serve 2 pessoas"
+        },
+        {
+          "id": "iscas-frango",
+          "nome": "Iscas de Frango Crocantes",
+          "preco": 34,
+          "detalhe": "Tiras de peito de frango empanadas na hora com limão e molho de ervas.",
+          "vegetariano": false,
+          "nota": "Serve 2 pessoas"
+        }
+      ]
+    },
+    {
+      "id": "bebidas",
+      "nome": "Sucos e Bebidas",
+      "itens": [
+        {
+          "id": "suco-laranja",
+          "nome": "Suco de Laranja Natural 400 ml",
+          "preco": 11,
+          "detalhe": "Espremido na hora, sem açúcar adicionado.",
+          "foto": "suco-laranja.jpg",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        },
+        {
+          "id": "suco-abacaxi",
+          "nome": "Suco de Abacaxi com Hortelã 400 ml",
+          "preco": 12,
+          "detalhe": "Fruta fresca batida na hora, servido bem gelado.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        },
+        {
+          "id": "limonada",
+          "nome": "Limonada com Hortelã 400 ml",
+          "preco": 10,
+          "detalhe": "Limão tahiti batido com gelo e folhas frescas.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        },
+        {
+          "id": "cha-gelado",
+          "nome": "Chá Gelado com Limão 400 ml",
+          "preco": 10,
+          "detalhe": "Infusão diária de chá preto com limão siciliano.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        },
+        {
+          "id": "refri-lata",
+          "nome": "Refrigerante Lata 350 ml",
+          "preco": 7,
+          "detalhe": "Cola, guaraná, laranja ou limão.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        },
+        {
+          "id": "agua",
+          "nome": "Água Mineral 500 ml",
+          "preco": 5,
+          "detalhe": "Com gás ou sem gás.",
+          "vegetariano": true,
+          "nota": "Sem carne"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ramo": "barbearia",
+  "nome": "Jacarandá",
+  "visivel": true,
+  "ordem": 1,
+  "pasta": "barbearia/template 2",
+  "cor": "#d8b36a",
+  "resumo": "Pedido de horário",
+  "frase": "Madeira, vinho e dourado, com cara de barbearia de tradição.",
+  "ideal": "Para quem trabalha com hora marcada.",
+  "faz": [
+    "O cliente escolhe serviço, barbeiro, dia e hora",
+    "O pedido chega pronto no seu WhatsApp",
+    "Mostra cada barbeiro com foto"
+  ],
+  "entrada": null,
+  "mensalidade": null,
+  "detalhe": {
+    "seletor": "#agendar",
+    "legenda": "Pedido de horário"
+  },
+  "filme": [
+    { "ate": "#servicos", "espera": 1 },
+    { "ate": "#agendar", "ateCelular": "#pedido", "espera": 0.2 },
+    { "escolhe": "select[name=servico]", "valor": "2" },
+    { "escolhe": "select[name=barbeiro]", "valor": "Rafael" },
+    { "escolhe": "input[name=dia]", "valor": "2026-01-16" },
+    { "escolhe": "select[name=hora]", "valor": "10:00" },
+    { "espera": 1.4 }
+  ]
+}

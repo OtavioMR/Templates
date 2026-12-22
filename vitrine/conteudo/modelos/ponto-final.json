@@ -1,0 +1,33 @@
+{
+  "ramo": "barbearia",
+  "nome": "Ponto Final",
+  "visivel": true,
+  "ordem": 2,
+  "pasta": "barbearia/template 4",
+  "cor": "#4fd0b8",
+  "resumo": "Calcula o total",
+  "frase": "Branco, direto e com cara de quebrada. Um ônibus anda no menu e mostra em que parte do site a pessoa está.",
+  "ideal": "Para quem quer que o cliente já saia de casa sabendo quanto vai pagar.",
+  "faz": [
+    "O cliente marca os serviços e a soma sai na hora",
+    "Mostra quem está atendendo hoje",
+    "Seis cortes com foto e preço"
+  ],
+  "entrada": null,
+  "mensalidade": null,
+  "detalhe": {
+    "seletor": "#precos",
+    "marcar": [
+      "input[value=degrade]",
+      "input[value=barba]"
+    ],
+    "legenda": "Soma dos serviços"
+  },
+  "filme": [
+    { "ate": "#cortes", "espera": 1 },
+    { "ate": "#precos", "espera": 0.3 },
+    { "toca": "#conta input[value=degrade]" },
+    { "toca": "#conta input[value=barba]" },
+    { "espera": 1.6 }
+  ]
+}

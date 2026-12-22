@@ -1,0 +1,13 @@
+Fotografias utilizadas apenas para demonstração (Unsplash License - uso gratuito):
+
+- hero.jpg: https://images.unsplash.com/photo-1561758033-f8ff74d6494a (Jonathan Borba)
+- brasa-cebola.jpg: https://images.unsplash.com/photo-1548435297-6fcc2b3def2f (Amirali Mirhashemian)
+- classico-chapa.jpg: https://images.unsplash.com/photo-1508736793122-f516e3ba5569 (AlietKitchen)
+- frango-crocante.jpg: https://images.unsplash.com/photo-1481070555726-e2fe8357725c
+- chapa.jpg: https://images.unsplash.com/photo-1763219805214-91fa634e6006
+- batata.jpg: https://images.unsplash.com/photo-1541592106381-b31e9677c0e5
+- milkshake.jpg: https://images.unsplash.com/photo-1577805947697-89e18249d767
+- equipe.jpg: https://images.unsplash.com/photo-1650619338416-1d39d2186bda
+- salao.jpg: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4
+
+No site publicado de cada cliente, substitua todas as imagens por fotos reais do estabelecimento, dos lanches e da equipe com autorização.

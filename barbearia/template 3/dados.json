@@ -1,0 +1,97 @@
+{
+  "demonstracao": true,
+  "nome": "Régua Barbearia",
+  "nomeCurto": "Régua",
+  "local": "Centro, São Paulo",
+  "descricaoGoogle": "Barbearia no Centro de São Paulo: degradê, crespo, social na tesoura e barba na navalha. Preços, avaliações e como chegar.",
+  "abertura": {
+    "foto": "degrade",
+    "linha1": "Corte na",
+    "linha2": "régua.",
+    "texto": "Degradê, crespo, tesoura e barba na navalha. No Centro de São Paulo, por ordem de chegada."
+  },
+  "faixa": ["Degradê", "Crespo", "Tesoura", "Navalha", "Barba"],
+  "cortes": {
+    "titulo": "Sai daqui assim",
+    "lista": [
+      { "nome": "Crespo no volume", "texto": "Redondo, desenhado e com as laterais limpas.", "foto": "crespo" },
+      { "nome": "Social na tesoura", "texto": "Risca de lado e nuca natural.", "foto": "social" },
+      { "nome": "Barba na navalha", "texto": "Toalha quente e contorno marcado.", "foto": "navalha" },
+      { "nome": "Corte e barba", "texto": "O pacote completo na mesma cadeira.", "foto": "tesoura" }
+    ]
+  },
+  "precos": {
+    "titulo": "Preço na parede",
+    "texto": "O que está aqui é o que você paga no balcão.",
+    "lista": [
+      { "nome": "Degradê", "preco": 50, "detalhe": "Baixo, médio ou alto" },
+      { "nome": "Crespo e cacheado", "preco": 55, "detalhe": "Modelagem e acabamento" },
+      { "nome": "Social na tesoura", "preco": 45, "detalhe": "Tesoura e pente" },
+      { "nome": "Barba", "preco": 40, "detalhe": "Toalha quente e navalha" },
+      { "nome": "Corte e barba", "preco": 80, "detalhe": "Os dois na mesma visita" },
+      { "nome": "Pezinho", "preco": 20, "detalhe": "Só o contorno" }
+    ]
+  },
+  "casa": {
+    "foto": "bancada",
+    "titulo": "Feito no bairro",
+    "textos": [
+      "A Régua nasceu para quem quer sair com o corte alinhado e sem perder a tarde. Você chega, pega a vez e senta.",
+      "Lâmina nova em cada cliente, máquina limpa entre um corte e outro e som ligado o dia inteiro."
+    ]
+  },
+  "equipe": {
+    "titulo": "Quem segura a máquina",
+    "lista": [
+      { "nome": "Serjão", "sobre": "Barba e navalha. É o mais antigo da casa.", "foto": "sergio" },
+      { "nome": "Caio", "sobre": "Tesoura e social. Capricha no acabamento.", "foto": "caio" },
+      { "nome": "Duda", "sobre": "Crespo, cacheado e degradê.", "foto": "helena" }
+    ]
+  },
+  "avaliacoes": {
+    "titulo": "A rua aprova",
+    "nota": { "media": 4.9, "total": 212, "fonte": "Google", "exemplo": true },
+    "link": "",
+    "lista": [
+      { "texto": "Degradê mais limpo que já fiz no Centro. Voltei na outra semana.", "nome": "Marcos A.", "servico": "Degradê", "estrelas": 5, "exemplo": true },
+      { "texto": "A Duda entende de crespo de verdade. Saio do jeito que pedi.", "nome": "Jonas M.", "servico": "Crespo e cacheado", "estrelas": 5, "exemplo": true },
+      { "texto": "Barba na navalha com toalha quente. O Serjão não tem pressa.", "nome": "Rodrigo P.", "servico": "Barba", "estrelas": 5, "exemplo": true },
+      { "texto": "Sábado tem fila, mas o corte compensa a espera.", "nome": "Thiago R.", "servico": "Corte e barba", "estrelas": 4, "exemplo": true }
+    ]
+  },
+  "endereco": {
+    "rua": "Rua Marquês de Almada, 57",
+    "bairro": "Centro",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "referencia": "Porta larga, azulejo na frente e banco na calçada."
+  },
+  "visite": { "titulo": "Cola aqui" },
+  "rodape": "Chega mais.",
+  "whatsapp": "",
+  "telefone": "",
+  "instagram": "",
+  "mapa": "",
+  "pagamento": "Pix, dinheiro, débito e crédito.",
+  "horario": {
+    "dom": null,
+    "seg": null,
+    "ter": ["10:00", "21:00"],
+    "qua": ["10:00", "21:00"],
+    "qui": ["10:00", "21:00"],
+    "sex": ["10:00", "22:00"],
+    "sab": ["09:00", "20:00"]
+  },
+  "fotos": {
+    "degrade": { "arquivo": "degrade.webp", "largura": 864, "altura": 1152, "posicao": "55% 30%", "alt": "Homem de perfil com degradê baixo e contorno marcado" },
+    "crespo": { "arquivo": "crespo.webp", "largura": 864, "altura": 1152, "posicao": "50% 30%", "alt": "Homem sorrindo com cabelo crespo modelado e cavanhaque aparado" },
+    "social": { "arquivo": "social.webp", "largura": 864, "altura": 1152, "posicao": "50% 40%", "alt": "Homem visto de costas com corte social penteado de lado" },
+    "navalha": { "arquivo": "navalha.webp", "largura": 864, "altura": 1152, "posicao": "50% 40%", "alt": "Barbeiro fazendo a barba de um cliente com navalha" },
+    "tesoura": { "arquivo": "tesoura.jpg", "largura": 928, "altura": 1152, "posicao": "55% 35%", "alt": "Barbeiro cortando o cabelo de um cliente com tesoura" },
+    "bancada": { "arquivo": "bancada.jpg", "largura": 1264, "altura": 848, "posicao": "45% 55%", "alt": "Toalha, tesouras, pente, escova e máquina sobre uma prateleira de madeira" },
+    "fachada": { "arquivo": "fachada.jpg", "largura": 1376, "altura": 768, "posicao": "45% 20%", "alt": "Fachada da barbearia com porta larga, azulejos, janela e banco na calçada" },
+    "sergio": { "arquivo": "sergio.jpg", "largura": 800, "altura": 1000, "posicao": "0% 0%", "alt": "Retrato de Serjão, de avental" },
+    "caio": { "arquivo": "caio.jpg", "largura": 928, "altura": 1152, "posicao": "50% 0%", "alt": "Retrato de Caio, de avental de couro e braços cruzados" },
+    "helena": { "arquivo": "helena.jpg", "largura": 800, "altura": 1000, "posicao": "100% 0%", "alt": "Retrato de Duda, de avental" }
+  }
+}

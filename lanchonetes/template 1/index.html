@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chapa Brasa | Vila Nova, São Paulo</title>
+<meta name="description" content="Lanchonete na Vila Nova, São Paulo. Veja o cardápio completo com preços, fotos dos lanches, horário de funcionamento e como chegar.">
+<meta name="theme-color" content="#141210">
+<meta property="og:title" content="Chapa Brasa">
+<meta property="og:description" content="Lanchonete na Vila Nova, São Paulo. Veja o cardápio completo com preços, fotos dos lanches, horário de funcionamento e como chegar.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141210'/%3E%3Crect x='5' y='8' width='22' height='5' rx='2.5' fill='%23F5B700'/%3E%3Crect x='5' y='15' width='22' height='4' rx='1' fill='%23C82812'/%3E%3Crect x='5' y='21' width='22' height='4' rx='2' fill='%23FFFFFF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" translate="no">Chapa Brasa</a>
+  <button type="button" class="abre-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+  <nav id="menu-principal" aria-label="Principal">
+    <a href="#destaques">Mais pedidos</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#chapa">A chapa</a>
+    <a href="#onde">Onde fica</a>
+  </nav>
+  <button type="button" class="botao botao-topo" data-aviso="whatsapp">Chamar no WhatsApp</button>
+  <div class="progresso-leitura" aria-hidden="true"><span id="progresso-barra"></span></div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="abertura" id="inicio" aria-labelledby="t-abertura">
+    <div class="abertura-cabecalho">
+      <h1 id="t-abertura">Lanche de chapa quente, feito na hora.</h1>
+      <div class="abertura-rodape">
+        <p>Carne moída no dia, pão selado na manteiga e batata temperada na Vila Nova. Veja o cardápio, confira o horário e venha comer no balcão.</p>
+        <div class="abertura-acao">
+          <a class="botao botao-destaque" href="#cardapio">Ver cardápio</a>
+          <p class="situacao" id="situacao" hidden></p>
+        </div>
+      </div>
+    </div>
+    <figure class="abertura-foto">
+      <img src="img/hero.jpg" width="1200" height="800" fetchpriority="high" alt="Hambúrguer artesanal com bacon crocante, queijo cheddar derretido e pão brioche dourado sobre tábua de madeira rústica">
+    </figure>
+  </section>
+
+  <section class="destaques claro" id="destaques" aria-labelledby="t-destaques">
+    <div class="secao-cabecalho">
+      <h2 id="t-destaques">Os campeões da chapa</h2>
+      <p>Três lanches que saem sem parar no balcão, preparados do zero a cada pedido.</p>
+    </div>
+    <div class="grade-destaques">
+      <article class="destaque-principal">
+        <div class="moldura moldura-larga">
+          <img src="img/brasa-cebola.jpg" width="1400" height="863" loading="lazy" alt="Hambúrguer artesanal com queijo cheddar derretido, cebola caramelizada e alface roxa no pão tostado sobre tábua de madeira">
+        </div>
+        <div class="destaque-info">
+          <div class="item-linha">
+            <h3>Brasa com Cebola Caramelizada</h3>
+            <span class="item-preco">R$ 36</span>
+          </div>
+          <p class="texto-aux">Hambúrguer artesanal de 160g selado na chapa, queijo cheddar derretido, cebola caramelizada no ponto, alface roxa e pão tostado na manteiga.</p>
+        </div>
+      </article>
+      <div class="destaques-coluna">
+        <article class="destaque-secundario">
+          <div class="moldura moldura-media">
+            <img src="img/classico-chapa.jpg" width="1400" height="2108" loading="lazy" alt="Hambúrguer clássico com queijo cheddar derretido, tomate, alface e pão brioche sobre mesa escura">
+          </div>
+          <div class="destaque-info">
+            <div class="item-linha">
+              <h3>Clássico da Chapa</h3>
+              <span class="item-preco">R$ 29</span>
+            </div>
+            <p class="texto-aux">Carne bovina fresca prensada na chapa quente, fatia generosa de queijo cheddar, tomate maduro, alface americana e pão brioche macio.</p>
+          </div>
+        </article>
+        <article class="destaque-secundario">
+          <div class="moldura moldura-media">
+            <img src="img/frango-crocante.jpg" width="1200" height="1600" loading="lazy" alt="Sanduíche de frango frito crocante com salada de repolho roxo e picles no pão com gergelim sobre bandeja de inox">
+          </div>
+          <div class="destaque-info">
+            <div class="item-linha">
+              <h3>Crocante de Frango</h3>
+              <span class="item-preco">R$ 32</span>
+            </div>
+            <p class="texto-aux">Sobrecoxa de frango empanada na hora, salada fresca de repolho roxo, picles artesanal e molho da casa no pão com gergelim.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio pedra" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="cardapio-cabecalho">
+      <div>
+        <h2 id="t-cardapio">Cardápio completo</h2>
+        <p>Pagamento em Pix, dinheiro, débito, crédito e vale-refeição.</p>
+      </div>
+      <div class="abas" role="tablist" aria-label="Categorias do cardápio">
+        <button type="button" role="tab" id="tab-todos" aria-selected="true" aria-controls="lista-cardapio" data-categoria="todos">Todos</button>
+        <button type="button" role="tab" id="tab-chapa" aria-selected="false" aria-controls="lista-cardapio" data-categoria="chapa">Na chapa</button>
+        <button type="button" role="tab" id="tab-porcoes" aria-selected="false" aria-controls="lista-cardapio" data-categoria="porcoes">Porções</button>
+        <button type="button" role="tab" id="tab-bebidas" aria-selected="false" aria-controls="lista-cardapio" data-categoria="bebidas">Bebidas</button>
+        <button type="button" role="tab" id="tab-sobremesas" aria-selected="false" aria-controls="lista-cardapio" data-categoria="sobremesas">Sobremesas</button>
+      </div>
+    </div>
+
+    <div class="folha-cardapio" id="lista-cardapio" role="region" aria-live="polite">
+
+      <div class="grupo-cardapio" data-grupo="chapa">
+        <h3>Na chapa</h3>
+        <ul class="itens-cardapio">
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Clássico da Chapa</span>
+              <span class="item-preco">R$ 29</span>
+            </div>
+            <p class="item-detalhe">Carne 140g, cheddar derretido, tomate, alface e pão brioche na manteiga.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Brasa Bacon Duplo</span>
+              <span class="item-preco">R$ 39</span>
+            </div>
+            <p class="item-detalhe">Dois discos de 100g prensados, duplo cheddar, bacon defumado crocante e molho da casa.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Brasa com Cebola Caramelizada</span>
+              <span class="item-preco">R$ 36</span>
+            </div>
+            <p class="item-detalhe">Carne 160g, cheddar, cebola caramelizada lenta e alface roxa no pão artesanal.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Crocante de Frango</span>
+              <span class="item-preco">R$ 32</span>
+            </div>
+            <p class="item-detalhe">Sobrecoxa empanada na hora, repolho roxo agridoce, picles e maionese de ervas.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">X-Salada da Casa</span>
+              <span class="item-preco">R$ 27</span>
+            </div>
+            <p class="item-detalhe">Carne 140g, queijo prato derretido, alface crespa, tomate, cebola roxa e maionese verde.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Grão na Chapa (Vegetariano)</span>
+              <span class="item-preco">R$ 31</span>
+            </div>
+            <p class="item-detalhe">Disco artesanal de grão-de-bico com especiarias, queijo prato, tomate, rúcula e molho da casa.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="porcoes">
+        <h3>Porções</h3>
+        <ul class="itens-cardapio">
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Batata Rústica com Páprica</span>
+              <span class="item-preco">R$ 18</span>
+            </div>
+            <p class="item-detalhe">Porção individual de batatas fritas crocantes temperadas com sal grosso e páprica defumada.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Batata para Dividir</span>
+              <span class="item-preco">R$ 32</span>
+            </div>
+            <p class="item-detalhe">Porção grande servida com dois potes de maionese da casa e ketchup artesanal.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Anéis de Cebola Empanados</span>
+              <span class="item-preco">R$ 24</span>
+            </div>
+            <p class="item-detalhe">Cebola fresca cortada na hora, empanada em massa leve e servida quente.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Molho Extra da Casa</span>
+              <span class="item-preco">R$ 5</span>
+            </div>
+            <p class="item-detalhe">Escolha entre maionese de alho assado, maionese verde ou barbecue levemente picante.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="bebidas">
+        <h3>Bebidas</h3>
+        <ul class="itens-cardapio">
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Refrigerante Lata 350 ml</span>
+              <span class="item-preco">R$ 8</span>
+            </div>
+            <p class="item-detalhe">Cola, guaraná, laranja ou limão, servido bem gelado.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Suco Natural da Fruta 400 ml</span>
+              <span class="item-preco">R$ 12</span>
+            </div>
+            <p class="item-detalhe">Laranja espremida na hora, limão com hortelã ou maracujá.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Chá Gelado da Casa 400 ml</span>
+              <span class="item-preco">R$ 11</span>
+            </div>
+            <p class="item-detalhe">Chá preto batido com limão siciliano e folhas frescas de hortelã.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Água Mineral 500 ml</span>
+              <span class="item-preco">R$ 6</span>
+            </div>
+            <p class="item-detalhe">Com gás ou sem gás.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="sobremesas">
+        <h3>Sobremesas</h3>
+        <ul class="itens-cardapio">
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Milkshake de Chocolate Belga</span>
+              <span class="item-preco">R$ 24</span>
+            </div>
+            <p class="item-detalhe">Sorvete artesanal batido com ganache meio amarga, chantilly fresco e cacau polvilhado.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Milkshake de Baunilha e Caramelo</span>
+              <span class="item-preco">R$ 22</span>
+            </div>
+            <p class="item-detalhe">Sorvete de creme com fava de baunilha e calda de caramelo salgado.</p>
+          </li>
+          <li>
+            <div class="item-linha">
+              <span class="item-nome">Brownie Quente com Sorvete</span>
+              <span class="item-preco">R$ 21</span>
+            </div>
+            <p class="item-detalhe">Fatia macia de brownie de chocolate aquecida na hora com uma bola de creme.</p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cardapio-aviso">
+      <p>Os pedidos são feitos direto no balcão ou na mesa. Para tirar dúvidas sobre movimento ou ingredientes, chame no WhatsApp.</p>
+      <button type="button" class="botao botao-escuro" data-aviso="whatsapp">Chamar no WhatsApp</button>
+    </div>
+  </section>
+
+  <section class="chapa brasa" id="chapa" aria-labelledby="t-chapa">
+    <div class="chapa-texto">
+      <h2 id="t-chapa">Chapa quente, pão selado e nada de lanche frio.</h2>
+      <p>A carne chega fresca todo dia e só vai para a chapa quando o pedido entra. A temperatura alta cria casquinha por fora e mantém o interior suculento.</p>
+      <p>O pão recebe manteiga de verdade e passa na chapa antes da montagem, para segurar o molho sem desmontar até a última mordida.</p>
+    </div>
+    <figure class="moldura moldura-chapa">
+      <img src="img/chapa.jpg" width="1200" height="800" loading="lazy" alt="Chapa quente de aço com hambúrgueres grelhando e pães brioche tostados enquanto o cozinheiro prepara o lanche">
+    </figure>
+  </section>
+
+  <section class="acompanhamentos escuro" id="acompanhamentos" aria-labelledby="t-acompanhamentos">
+    <div class="secao-cabecalho">
+      <h2 id="t-acompanhamentos">Para fechar a mesa.</h2>
+      <p>Batata frita na hora com páprica defumada e milkshake cremoso batido no ponto de colher.</p>
+    </div>
+    <div class="grade-acompanhamentos">
+      <figure class="acompanhamento-item acompanhamento-largo">
+        <div class="moldura moldura-larga">
+          <img src="img/batata.jpg" width="1200" height="800" loading="lazy" alt="Porção de batatas fritas douradas temperadas com páprica em prato preto sobre mesa de madeira escura">
+        </div>
+        <figcaption>
+          <div class="item-linha">
+            <h3>Batata Rústica com Páprica</h3>
+            <span class="item-preco preco-claro">R$ 18</span>
+          </div>
+          <p class="texto-aux">Frita em óleo limpo, sequinha por fora e macia por dentro.</p>
+        </figcaption>
+      </figure>
+      <figure class="acompanhamento-item acompanhamento-alto">
+        <div class="moldura moldura-alta">
+          <img src="img/milkshake.jpg" width="1200" height="1750" loading="lazy" alt="Milkshake cremoso de chocolate em caneca de vidro com chantilly e cacau em pó sobre fundo escuro">
+        </div>
+        <figcaption>
+          <div class="item-linha">
+            <h3>Milkshake de Chocolate Belga</h3>
+            <span class="item-preco preco-claro">R$ 24</span>
+          </div>
+          <p class="texto-aux">Cremoso, com calda de chocolate meio amargo e chantilly batido na hora.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="casa claro" id="casa" aria-labelledby="t-casa">
+    <figure class="casa-foto">
+      <div class="moldura moldura-retrato">
+        <img src="img/equipe.jpg" width="1200" height="1800" loading="lazy" alt="Cozinheiro sorridente de camiseta vermelha e avental escuro preparando ingredientes atrás do balcão da lanchonete">
+      </div>
+      <figcaption class="texto-aux">Lucas no preparo do balcão antes de abrir as portas.</figcaption>
+    </figure>
+    <div class="casa-texto">
+      <h2 id="t-casa">Feito por gente do bairro, para comer sem pressa.</h2>
+      <p>A Chapa Brasa começou em uma cozinha pequena, testando ponto de carne, corte de batata e receita de maionese até acertar o sabor que a gente gosta de comer.</p>
+      <p>Hoje, Lucas cuida da chapa e da seleção dos cortes, enquanto Marina comanda o balcão, os molhos da casa e as sobremesas. Quem passa por aqui sente o cheiro da chapa já na calçada.</p>
+    </div>
+  </section>
+
+  <section class="duvidas pedra" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="duvidas-topo">
+      <h2 id="t-duvidas">Antes de vir</h2>
+      <p>Informações diretas sobre atendimento presencial, reservas e pagamentos.</p>
+    </div>
+    <div class="duvidas-lista">
+      <details>
+        <summary>Vocês recebem pedidos pelo site ou fazem entrega?</summary>
+        <p>Não. Este site serve para você consultar o cardápio atualizado, os preços, o horário e o endereço. Os pedidos são feitos presencialmente no balcão ou nas mesas.</p>
+      </details>
+      <details>
+        <summary>Preciso reservar mesa antes de ir?</summary>
+        <p>Não trabalhamos com reserva de mesas. O atendimento é por ordem de chegada durante todo o horário de funcionamento.</p>
+      </details>
+      <details>
+        <summary>Tem opção vegetariana no cardápio?</summary>
+        <p>Sim. O Grão na Chapa é preparado com hambúrguer artesanal de grão-de-bico, queijo prato, vegetais frescos e molho da casa, feito em área separada da chapa.</p>
+      </details>
+      <details>
+        <summary>Quais formas de pagamento vocês aceitam?</summary>
+        <p>Aceitamos Pix, dinheiro, cartões de débito, crédito e vale-refeição.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="onde escuro" id="onde" aria-labelledby="t-onde">
+    <figure class="salao-foto">
+      <img src="img/salao.jpg" width="1400" height="933" loading="lazy" alt="Salão interno moderno da lanchonete com mesas de madeira, bancos escuros e iluminação quente acolhedora">
+    </figure>
+    <div class="onde-grade">
+      <div class="onde-endereco">
+        <h2 id="t-onde">Rua das Brasas, 214</h2>
+        <p>Vila Nova, São Paulo. Esquina com a Praça das Palmeiras, fachada escura com luz quente no salão.</p>
+        <div class="acoes-onde">
+          <button type="button" class="botao botao-destaque" data-aviso="mapa">Abrir no mapa</button>
+          <button type="button" class="link-util" id="copiar" data-texto="Rua das Brasas, 214, Vila Nova, São Paulo - SP">Copiar endereço</button>
+        </div>
+        <p class="copiado texto-aux" role="status" id="copiado"></p>
+      </div>
+      <div class="onde-horario">
+        <h3>Horário de funcionamento</h3>
+        <table>
+          <tbody>
+            <tr data-dia="seg"><th scope="row">Segunda</th><td>Fechado</td></tr>
+            <tr data-dia="ter"><th scope="row">Terça</th><td>18h às 23h</td></tr>
+            <tr data-dia="qua"><th scope="row">Quarta</th><td>18h às 23h</td></tr>
+            <tr data-dia="qui"><th scope="row">Quinta</th><td>18h às 23h</td></tr>
+            <tr data-dia="sex"><th scope="row">Sexta</th><td>18h às 0h</td></tr>
+            <tr data-dia="sab"><th scope="row">Sábado</th><td>12h às 0h</td></tr>
+            <tr data-dia="dom"><th scope="row">Domingo</th><td>12h às 22h</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="onde-contato">
+        <h3>Contato</h3>
+        <div class="links-contato">
+          <button type="button" class="link-util" data-aviso="whatsapp">WhatsApp</button>
+          <button type="button" class="link-util" data-aviso="telefone">Telefone</button>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape escuro">
+  <div class="rodape-linha">
+    <a class="marca" href="#inicio" translate="no">Chapa Brasa</a>
+    <p class="texto-aux">Rua das Brasas, 214, Vila Nova (São Paulo/SP)</p>
+  </div>
+  <p class="nota texto-aux">Site demonstrativo. A lanchonete, os nomes, o endereço e os preços são fictícios, e as fotos são ilustrativas para demonstração.</p>
+</footer>
+
+<div class="barra-movel" id="barra" hidden>
+  <a class="botao botao-destaque" href="#onde">Como chegar</a>
+  <button type="button" class="botao botao-vazado" data-aviso="whatsapp">WhatsApp</button>
+</div>
+
+<button type="button" class="voltar-topo" id="voltar-topo" aria-label="Voltar ao topo" title="Voltar ao topo">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<dialog id="aviso" aria-labelledby="aviso-t">
+  <h2 id="aviso-t">Site de demonstração</h2>
+  <p id="aviso-p"></p>
+  <form method="dialog"><button class="botao botao-escuro">Voltar ao site</button></form>
+</dialog>
+
+<script type="application/json" id="horario">{"seg":null,"ter":["18:00","23:00"],"qua":["18:00","23:00"],"qui":["18:00","23:00"],"sex":["18:00","23:59"],"sab":["12:00","23:59"],"dom":["12:00","22:00"]}</script>
+<script src="site.js" defer></script>
+</body>
+</html>

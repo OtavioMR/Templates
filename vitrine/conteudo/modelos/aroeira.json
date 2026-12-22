@@ -1,0 +1,27 @@
+{
+  "ramo": "barbearia",
+  "nome": "Aroeira",
+  "visivel": true,
+  "ordem": 4,
+  "pasta": "barbearia/template 1",
+  "cor": "#a9bbaa",
+  "resumo": "Simples e direto",
+  "frase": "Azulejo verde e foto grande na abertura. Vai direto ao ponto.",
+  "ideal": "Para quem atende por ordem de chegada e só precisa mostrar preço, horário e endereço.",
+  "faz": [
+    "Preços, horário e endereço sem rodeio",
+    "Cortes com a frase para o cliente pedir igual",
+    "Respostas para as dúvidas mais comuns"
+  ],
+  "entrada": null,
+  "mensalidade": null,
+  "detalhe": {
+    "seletor": "#precos",
+    "legenda": "Preços"
+  },
+  "filme": [
+    { "ate": ".chegar", "espera": 1 },
+    { "ate": "#precos", "espera": 1.3 },
+    { "ate": "#cortes", "espera": 1.6 }
+  ]
+}

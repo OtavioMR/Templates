@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "template3",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "4173", "--bind", "127.0.0.1", "--directory", "barbearia/template 3"],
+      "port": 4173
+    },
+    {
+      "name": "template4",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "4174", "--bind", "127.0.0.1", "--directory", "barbearia/template 4"],
+      "port": 4174
+    },
+    {
+      "name": "vitrine",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "4180", "--bind", "127.0.0.1", "--directory", "vitrine/publicar"],
+      "port": 4180
+    }
+  ]
+}

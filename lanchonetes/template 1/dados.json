@@ -1,0 +1,233 @@
+{
+  "demonstracao": true,
+  "nome": "Chapa Brasa",
+  "titulo": "Lanche de chapa quente, feito na hora.",
+  "apresentacao": "Carne moída no dia, pão selado na manteiga e batata temperada na Vila Nova. Veja o cardápio, confira o horário e venha comer no balcão.",
+  "descricaoGoogle": "Lanchonete na Vila Nova, São Paulo. Veja o cardápio completo com preços, fotos dos lanches, horário de funcionamento e como chegar.",
+  "endereco": {
+    "rua": "Rua das Brasas, 214",
+    "bairro": "Vila Nova",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "referencia": "Esquina com a Praça das Palmeiras, fachada escura com luz quente no salão."
+  },
+  "whatsapp": "",
+  "mensagemWhatsapp": "Oi! Vi o cardápio no site da Chapa Brasa e queria tirar uma dúvida.",
+  "telefone": "",
+  "instagram": "",
+  "mapa": "",
+  "pagamento": "Pix, dinheiro, débito, crédito e vale-refeição.",
+  "avisoAtendimento": "Os pedidos são feitos direto no balcão ou na mesa. Para tirar dúvidas sobre movimento ou ingredientes, chame no WhatsApp.",
+  "horario": {
+    "seg": null,
+    "ter": ["18:00", "23:00"],
+    "qua": ["18:00", "23:00"],
+    "qui": ["18:00", "23:00"],
+    "sex": ["18:00", "23:59"],
+    "sab": ["12:00", "23:59"],
+    "dom": ["12:00", "22:00"]
+  },
+  "destaques": [
+    {
+      "foto": "brasa-cebola.jpg",
+      "largura": 1400,
+      "altura": 863,
+      "nome": "Brasa com Cebola Caramelizada",
+      "preco": 36,
+      "descricao": "Hambúrguer artesanal de 160g selado na chapa, queijo cheddar derretido, cebola caramelizada no ponto, alface roxa e pão tostado na manteiga.",
+      "alt": "Hambúrguer artesanal com queijo cheddar derretido, cebola caramelizada e alface roxa no pão tostado sobre tábua de madeira"
+    },
+    {
+      "foto": "classico-chapa.jpg",
+      "largura": 1400,
+      "altura": 2108,
+      "nome": "Clássico da Chapa",
+      "preco": 29,
+      "descricao": "Carne bovina fresca prensada na chapa quente, fatia generosa de queijo cheddar, tomate maduro, alface americana e pão brioche macio.",
+      "alt": "Hambúrguer clássico com queijo cheddar derretido, tomate, alface e pão brioche sobre mesa escura"
+    },
+    {
+      "foto": "frango-crocante.jpg",
+      "largura": 1200,
+      "altura": 1600,
+      "nome": "Crocante de Frango",
+      "preco": 32,
+      "descricao": "Sobrecoxa de frango empanada na hora, salada fresca de repolho roxo, picles artesanal e molho da casa no pão com gergelim.",
+      "alt": "Sanduíche de frango frito crocante com salada de repolho roxo e picles no pão com gergelim sobre bandeja de inox"
+    }
+  ],
+  "cardapio": [
+    {
+      "categoria": "chapa",
+      "rotulo": "Na chapa",
+      "itens": [
+        {
+          "nome": "Clássico da Chapa",
+          "preco": 29,
+          "detalhe": "Carne 140g, cheddar derretido, tomate, alface e pão brioche na manteiga."
+        },
+        {
+          "nome": "Brasa Bacon Duplo",
+          "preco": 39,
+          "detalhe": "Dois discos de 100g prensados, duplo cheddar, bacon defumado crocante e molho da casa."
+        },
+        {
+          "nome": "Brasa com Cebola Caramelizada",
+          "preco": 36,
+          "detalhe": "Carne 160g, cheddar, cebola caramelizada lenta e alface roxa no pão artesanal."
+        },
+        {
+          "nome": "Crocante de Frango",
+          "preco": 32,
+          "detalhe": "Sobrecoxa empanada na hora, repolho roxo agridoce, picles e maionese de ervas."
+        },
+        {
+          "nome": "X-Salada da Casa",
+          "preco": 27,
+          "detalhe": "Carne 140g, queijo prato derretido, alface crespa, tomate, cebola roxa e maionese verde."
+        },
+        {
+          "nome": "Grão na Chapa (Vegetariano)",
+          "preco": 31,
+          "detalhe": "Disco artesanal de grão-de-bico com especiarias, queijo prato, tomate, rúcula e molho da casa."
+        }
+      ]
+    },
+    {
+      "categoria": "porcoes",
+      "rotulo": "Porções",
+      "itens": [
+        {
+          "nome": "Batata Rústica com Páprica",
+          "preco": 18,
+          "detalhe": "Porção individual de batatas fritas crocantes temperadas com sal grosso e páprica defumada."
+        },
+        {
+          "nome": "Batata para Dividir",
+          "preco": 32,
+          "detalhe": "Porção grande servida com dois potes de maionese da casa e ketchup artesanal."
+        },
+        {
+          "nome": "Anéis de Cebola Empanados",
+          "preco": 24,
+          "detalhe": "Cebola fresca cortada na hora, empanada em massa leve e servida quente."
+        },
+        {
+          "nome": "Molho Extra da Casa",
+          "preco": 5,
+          "detalhe": "Escolha entre maionese de alho assado, maionese verde ou barbecue levemente picante."
+        }
+      ]
+    },
+    {
+      "categoria": "bebidas",
+      "rotulo": "Bebidas",
+      "itens": [
+        {
+          "nome": "Refrigerante Lata 350 ml",
+          "preco": 8,
+          "detalhe": "Cola, guaraná, laranja ou limão, servido bem gelado."
+        },
+        {
+          "nome": "Suco Natural da Fruta 400 ml",
+          "preco": 12,
+          "detalhe": "Laranja espremida na hora, limão com hortelã ou maracujá."
+        },
+        {
+          "nome": "Chá Gelado da Casa 400 ml",
+          "preco": 11,
+          "detalhe": "Chá preto batido com limão siciliano e folhas frescas de hortelã."
+        },
+        {
+          "nome": "Água Mineral 500 ml",
+          "preco": 6,
+          "detalhe": "Com gás ou sem gás."
+        }
+      ]
+    },
+    {
+      "categoria": "sobremesas",
+      "rotulo": "Sobremesas",
+      "itens": [
+        {
+          "nome": "Milkshake de Chocolate Belga",
+          "preco": 24,
+          "detalhe": "Sorvete artesanal batido com ganache meio amarga, chantilly fresco e cacau polvilhado."
+        },
+        {
+          "nome": "Milkshake de Baunilha e Caramelo",
+          "preco": 22,
+          "detalhe": "Sorvete de creme com fava de baunilha e calda de caramelo salgado."
+        },
+        {
+          "nome": "Brownie Quente com Sorvete",
+          "preco": 21,
+          "detalhe": "Fatia macia de brownie de chocolate aquecida na hora com uma bola de creme."
+        }
+      ]
+    }
+  ],
+  "oficio": {
+    "titulo": "Chapa quente, pão selado e nada de lanche frio.",
+    "textos": [
+      "A carne chega fresca todo dia e só vai para a chapa quando o pedido entra. A temperatura alta cria casquinha por fora e mantém o interior suculento.",
+      "O pão recebe manteiga de verdade e passa na chapa antes da montagem, para segurar o molho sem desmontar até a última mordida."
+    ]
+  },
+  "acompanhamentos": {
+    "titulo": "Para fechar a mesa.",
+    "texto": "Batata frita na hora com páprica defumada e milkshake cremoso batido no ponto de colher.",
+    "itens": [
+      {
+        "foto": "batata.jpg",
+        "largura": 1200,
+        "altura": 800,
+        "nome": "Batata Rústica com Páprica",
+        "preco": 18,
+        "detalhe": "Frita em óleo limpo, sequinha por fora e macia por dentro.",
+        "alt": "Porção de batatas fritas douradas temperadas com páprica em prato preto sobre mesa de madeira escura"
+      },
+      {
+        "foto": "milkshake.jpg",
+        "largura": 1200,
+        "altura": 1750,
+        "nome": "Milkshake de Chocolate Belga",
+        "preco": 24,
+        "detalhe": "Cremoso, com calda de chocolate meio amargo e chantilly batido na hora.",
+        "alt": "Milkshake cremoso de chocolate em caneca de vidro com chantilly e cacau em pó sobre fundo escuro"
+      }
+    ]
+  },
+  "historia": {
+    "titulo": "Feito por gente do bairro, para comer sem pressa.",
+    "textos": [
+      "A Chapa Brasa começou em uma cozinha pequena, testando ponto de carne, corte de batata e receita de maionese até acertar o sabor que a gente gosta de comer.",
+      "Hoje, Lucas cuida da chapa e da seleção dos cortes, enquanto Marina comanda o balcão, os molhos da casa e as sobremesas. Quem passa por aqui sente o cheiro da chapa já na calçada."
+    ],
+    "legenda": "Lucas no preparo do balcão antes de abrir as portas."
+  },
+  "perguntas": [
+    {
+      "p": "Vocês recebem pedidos pelo site ou fazem entrega?",
+      "r": "Não. Este site serve para você consultar o cardápio atualizado, os preços, o horário e o endereço. Os pedidos são feitos presencialmente no balcão ou nas mesas."
+    },
+    {
+      "p": "Preciso reservar mesa antes de ir?",
+      "r": "Não trabalhamos com reserva de mesas. O atendimento é por ordem de chegada durante todo o horário de funcionamento."
+    },
+    {
+      "p": "Tem opção vegetariana no cardápio?",
+      "r": "Sim. O Grão na Chapa é preparado com hambúrguer artesanal de grão-de-bico, queijo prato, vegetais frescos e molho da casa, feito em área separada da chapa."
+    },
+    {
+      "p": "Quais formas de pagamento vocês aceitam?",
+      "r": "Aceitamos Pix, dinheiro, cartões de débito, crédito e vale-refeição."
+    }
+  ],
+  "descricaoFotos": {
+    "hero": "Hambúrguer artesanal com bacon crocante, queijo cheddar derretido e pão brioche dourado sobre tábua de madeira rústica",
+    "chapa": "Chapa quente de aço com hambúrgueres grelhando e pães brioche tostados enquanto o cozinheiro prepara o lanche",
+    "equipe": "Cozinheiro sorridente de camiseta vermelha e avental escuro preparando ingredientes atrás do balcão da lanchonete",
+    "salao": "Salão interno moderno da lanchonete com mesas de madeira, bancos escuros e iluminação quente acolhedora"
+  }
+}

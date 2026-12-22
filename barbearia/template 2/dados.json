@@ -1,0 +1,86 @@
+{
+  "demonstracao": true,
+  "nome": "Barbearia Jacarandá",
+  "nomeCurto": "Jacarandá",
+  "local": "Vila Jacarandá, São Paulo",
+  "descricaoGoogle": "Barbearia clássica na Vila Jacarandá. Corte, barba com toalha quente e navalha. Peça seu horário pelo WhatsApp.",
+  "abertura": {
+    "linha": "Barbearia clássica em São Paulo",
+    "titulo": "Corte clássico.",
+    "destaque": "Sem pressa.",
+    "texto": "Tesoura, navalha e toalha quente, numa casa feita para você sentar e esquecer o relógio."
+  },
+  "endereco": {
+    "rua": "Rua dos Jacarandás, 412",
+    "bairro": "Vila Jacarandá",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "referencia": "Fachada de madeira escura, com duas luminárias de latão na porta."
+  },
+  "whatsapp": "",
+  "telefone": "",
+  "instagram": "",
+  "mapa": "",
+  "pagamento": "Pix, dinheiro, débito e crédito.",
+  "horario": {
+    "dom": null,
+    "seg": null,
+    "ter": ["09:00", "20:00"],
+    "qua": ["09:00", "20:00"],
+    "qui": ["09:00", "21:00"],
+    "sex": ["09:00", "21:00"],
+    "sab": ["08:00", "18:00"]
+  },
+  "servicos": {
+    "titulo": "Escolha o seu",
+    "destaque": "ritual.",
+    "texto": "Todo serviço começa com uma conversa sobre o que você quer e termina com o acabamento na navalha.",
+    "lista": [
+      { "nome": "Corte clássico", "preco": 65, "minutos": 45, "detalhe": "Tesoura ou máquina, lavagem e finalização com pomada." },
+      { "nome": "Barba com toalha quente", "preco": 55, "minutos": 30, "detalhe": "Toalha quente, óleo, desenho na navalha e bálsamo." },
+      { "nome": "Corte e barba", "preco": 110, "minutos": 75, "detalhe": "Os dois serviços na mesma cadeira, sem correria." },
+      { "nome": "Barbear na navalha", "preco": 60, "minutos": 40, "detalhe": "Rosto liso, com duas toalhas quentes e espuma no pincel." },
+      { "nome": "Acabamento", "preco": 25, "minutos": 15, "detalhe": "Pezinho, nuca e contorno entre um corte e outro." }
+    ]
+  },
+  "oficio": {
+    "titulo": "Feito à mão,",
+    "destaque": "no seu tempo.",
+    "textos": [
+      "Corte bom não sai na pressa. O barbeiro olha o caimento do fio, pergunta como é a sua rotina e só então pega a tesoura.",
+      "Na barba, a toalha quente vem antes de qualquer lâmina. A navalha entra por último, para marcar o contorno."
+    ],
+    "assinatura": "Equipe Jacarandá"
+  },
+  "equipe": {
+    "titulo": "Quem cuida",
+    "destaque": "de você.",
+    "lista": [
+      { "nome": "Rafael", "foto": "rafael", "funcao": "Barba e navalha", "sobre": "Faz a barba sem pressa e não dispensa a toalha quente." },
+      { "nome": "Bento", "foto": "bento", "funcao": "Degradê e cabelo crespo", "sobre": "Acerta o degradê e respeita o volume do fio." },
+      { "nome": "Lia", "foto": "lia", "funcao": "Tesoura e cortes longos", "sobre": "Trabalha o caimento na tesoura, do social ao comprido." }
+    ]
+  },
+  "casa": {
+    "titulo": "Mais que",
+    "destaque": "um corte.",
+    "texto": "Madeira, couro e luz baixa. Enquanto espera, tem café coado na hora e conversa boa no balcão."
+  },
+  "perguntas": [
+    { "p": "O horário fica reservado na hora?", "r": "Você envia o pedido pelo WhatsApp e o horário vale depois que a barbearia confirmar." },
+    { "p": "Atendem sem horário marcado?", "r": "Sim, quando há cadeira livre. Com horário confirmado você não espera a vez." },
+    { "p": "E se eu precisar desmarcar?", "r": "Avise pelo WhatsApp assim que souber, para a cadeira ficar livre para outra pessoa." }
+  ],
+  "rodape": {
+    "frase": "Bom corte,",
+    "destaque": "boa conversa."
+  },
+  "descricaoFotos": {
+    "hero": "Salão com lambris de madeira, parede vinho, espelho dourado e cadeira de barbeiro em couro",
+    "oficio": "Mãos de um barbeiro cortando cabelo com tesoura e pente",
+    "navalha": "Barbear tradicional na navalha, com espuma e toalha quente",
+    "bancada": "Navalha, pincel, tigela de espuma, tesouras e frascos sobre um balcão escuro",
+    "fachada": "Fachada de madeira escura da barbearia à noite, com luz quente por dentro",
+    "barbeiro": "Retrato de quem atende na barbearia: "
+  }
+}

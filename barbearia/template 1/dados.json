@@ -1,0 +1,146 @@
+{
+  "demonstracao": true,
+  "nome": "Barbearia Aroeira",
+  "titulo": "Corte e barba por ordem de chegada",
+  "apresentacao": "De terça a sábado, na Vila Aroeira. Você chega, senta e é atendido na sua vez.",
+  "descricaoGoogle": "Barbearia na Vila Aroeira. Veja serviços, preços, horário de funcionamento e como chegar. Atendimento por ordem de chegada.",
+  "endereco": {
+    "rua": "Rua das Aroeiras, 128",
+    "bairro": "Vila Aroeira",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "referencia": "Porta larga, azulejo verde e um banco de madeira na calçada."
+  },
+  "whatsapp": "",
+  "mensagemWhatsapp": "Oi! Vi o site da barbearia e queria tirar uma dúvida.",
+  "telefone": "",
+  "instagram": "",
+  "mapa": "",
+  "horario": {
+    "dom": null,
+    "seg": null,
+    "ter": [
+      "09:00",
+      "20:00"
+    ],
+    "qua": [
+      "09:00",
+      "20:00"
+    ],
+    "qui": [
+      "09:00",
+      "20:00"
+    ],
+    "sex": [
+      "09:00",
+      "20:00"
+    ],
+    "sab": [
+      "08:00",
+      "18:00"
+    ]
+  },
+  "servicos": [
+    {
+      "nome": "Corte",
+      "preco": 45,
+      "detalhe": "Tesoura ou máquina, com acabamento na nuca"
+    },
+    {
+      "nome": "Barba",
+      "preco": 35,
+      "detalhe": "Toalha quente e contorno na navalha"
+    },
+    {
+      "nome": "Corte e barba",
+      "preco": 70,
+      "detalhe": "Os dois serviços na mesma visita"
+    },
+    {
+      "nome": "Pezinho",
+      "preco": 15,
+      "detalhe": "Só o contorno"
+    },
+    {
+      "nome": "Degradê",
+      "preco": 50,
+      "detalhe": "Baixo, médio ou alto"
+    },
+    {
+      "nome": "Sobrancelha",
+      "preco": 15,
+      "detalhe": "Na navalha ou pinça"
+    },
+    {
+      "nome": "Corte infantil",
+      "preco": 40,
+      "detalhe": "Até 10 anos"
+    }
+  ],
+  "pagamento": "Pix, dinheiro, débito e crédito.",
+  "cortes": [
+    {
+      "foto": "degrade",
+      "nome": "Degradê baixo",
+      "pedido": "“Degradê baixo, começando na pele, com textura em cima.”",
+      "alt": "Homem de perfil com degradê baixo e contorno marcado"
+    },
+    {
+      "foto": "social",
+      "nome": "Social na tesoura",
+      "pedido": "“Só tesoura, risca de lado e nuca natural.”",
+      "alt": "Homem visto de costas em três quartos, com corte social penteado de lado"
+    },
+    {
+      "foto": "crespo",
+      "nome": "Crespo arredondado",
+      "pedido": "“Mantém o volume, arredonda e limpa as laterais.”",
+      "alt": "Homem sorrindo com cabelo crespo arredondado e cavanhaque aparado"
+    }
+  ],
+  "equipe": [
+    {
+      "nome": "Josué",
+      "sobre": "Cuida dos cortes na tesoura e da barba na navalha."
+    },
+    {
+      "nome": "Renata",
+      "sobre": "Cuida dos degradês e dos cabelos crespos e cacheados."
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "Preciso marcar horário?",
+      "r": "Não. O atendimento é por ordem de chegada, durante todo o horário de funcionamento."
+    },
+    {
+      "p": "Posso escolher quem vai me atender?",
+      "r": "Pode. Avise ao chegar e espere a vez da cadeira dessa pessoa."
+    },
+    {
+      "p": "Vocês abrem em feriados?",
+      "r": "Depende do feriado. Confirme pelo WhatsApp antes de sair de casa."
+    }
+  ],
+  "chegar": {
+    "titulo": "É só chegar",
+    "textos": [
+      "Não trabalhamos com hora marcada. Quem chega primeiro é atendido primeiro, e você pode esperar no banco da calçada ou lá dentro.",
+      "Quer saber como está o movimento? Pergunte pelo WhatsApp antes de sair de casa."
+    ]
+  },
+  "barba": {
+    "titulo": "Barba na navalha",
+    "textos": [
+      "Primeiro a toalha quente, para amaciar os fios. Depois o volume, na tesoura ou na máquina. A navalha entra no final, para marcar o contorno do rosto e do pescoço.",
+      "Se quiser só limpar as linhas, peça o pezinho."
+    ]
+  },
+  "descricaoFotos": {
+    "abertura": "Barbeiro cortando o cabelo de um cliente com tesoura, em frente a uma parede de azulejos verdes",
+    "bancada": "Tesouras, pente, escova e máquina de corte sobre uma prateleira de madeira",
+    "barba": "Barbeiro fazendo o contorno de uma barba cheia com navalha",
+    "equipe": "Josué e Renata, de avental verde, em frente à parede de azulejos",
+    "fachada": "Fachada da barbearia, com porta larga, azulejos verdes e banco de madeira na calçada"
+  }
+}

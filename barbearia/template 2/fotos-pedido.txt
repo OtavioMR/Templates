@@ -1,0 +1,10 @@
+Use your image generation tool (Nano Banana) to create 6 photographs and save each one into the fotos-originais folder with the exact file name given. Do not do anything else: no code, no other files. Use fotos-originais/hero.png as the reference for the room and fotos-originais/rafael.png as the reference for framing and light of the portraits.
+
+Shared art direction: premium editorial photography of a classic gentlemen's barbershop in Brazil. Dark mahogany wood panelling, deep oxblood walls, aged brass wall lamps with warm glow, ornate dark-gold framed mirrors, vintage cognac leather barber chairs, amber glass bottles. Warm low-key cinematic light, rich deep shadows, shallow depth of field, natural skin texture. Absolutely no text, letters, signs, logos, watermarks or borders.
+
+1. oficio.png - 4:5. Close-up of a barber's hands cutting a man's hair with scissors and a black comb.
+2. navalha.png - 4:5. A traditional straight razor shave, client reclined with lather and hot towel, barber's hand holding the razor.
+3. bancada.png - 3:2. Straight razor, shaving brush, lather bowl, scissors and amber bottles on a dark wood and marble counter.
+4. bento.png - 4:5. Portrait of barber Bento: Black Brazilian man about 30, clean fade, black shirt, brown leather apron, relaxed.
+5. lia.png - 4:5. Portrait of barber Lia: Brazilian woman about 32, dark hair tied back, black shirt, brown leather apron.
+6. fachada.png - 16:9. The shop front at night on a Sao Paulo street: dark painted wooden facade with tall windows, warm light inside showing barber chairs, two brass lamps, no signage.

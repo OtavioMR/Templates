@@ -1,0 +1,287 @@
+{
+  "demonstracao": true,
+  "nome": "Esquina 42",
+  "titulo": "Lanche de chapa, suco natural e porção servida quente.",
+  "apresentacao": "Na Vila Clara, do almoço até a noite. Consulte o cardápio completo com busca rápida, confira o horário de hoje e venha para o balcão.",
+  "descricaoGoogle": "Lanchonete Esquina 42 na Vila Clara, São Paulo. Cardápio completo com X-lanches, prensados, combos, porções e sucos naturais.",
+  "linkCardapioQr": "../cardapio-qr/index.html",
+  "endereco": {
+    "rua": "Avenida das Palmeiras, 420",
+    "bairro": "Vila Clara",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "referencia": "Esquina com a Rua dos Ipês, salão claro com janelas amplas e mesas internas."
+  },
+  "whatsapp": "",
+  "mensagemWhatsapp": "Oi! Vi o cardápio da Esquina 42 no site e queria tirar uma dúvida.",
+  "telefone": "",
+  "instagram": "",
+  "mapa": "",
+  "pagamento": "Pix, dinheiro, débito, crédito, vale-refeição e vale-alimentação.",
+  "avisoAtendimento": "Os pedidos são feitos direto no balcão ou com a equipe no salão. Este site não recebe pedido online nem entrega.",
+  "horario": {
+    "seg": ["11:00", "22:30"],
+    "ter": ["11:00", "22:30"],
+    "qua": ["11:00", "22:30"],
+    "qui": ["11:00", "22:30"],
+    "sex": ["11:00", "23:30"],
+    "sab": ["11:30", "23:30"],
+    "dom": ["12:00", "21:30"]
+  },
+  "tiraAbertura": [
+    {
+      "foto": "x-duplo.jpg",
+      "largura": 1400,
+      "altura": 1163,
+      "alt": "Hambúrguer duplo na chapa com queijo cheddar, molho da casa, picles, tomate e alface sobre tábua clara"
+    },
+    {
+      "foto": "prensado-cha.jpg",
+      "largura": 1400,
+      "altura": 933,
+      "alt": "Lanche prensado grelhado na chapa acompanhado de batata frita, molho verde e chá gelado com limão"
+    },
+    {
+      "foto": "suco-laranja.jpg",
+      "largura": 1200,
+      "altura": 1800,
+      "alt": "Copo alto de suco de laranja natural espremido na hora com rodela de fruta sobre o balcão"
+    }
+  ],
+  "cardapio": [
+    {
+      "categoria": "xlanches",
+      "rotulo": "X-Lanches",
+      "itens": [
+        {
+          "nome": "X-Salada da Esquina",
+          "preco": 25,
+          "detalhe": "Hambúrguer bovino 130g, queijo prato derretido, alface americana, tomate maduro e maionese da casa."
+        },
+        {
+          "nome": "X-Bacon Crocante",
+          "preco": 29,
+          "detalhe": "Hambúrguer 130g, queijo prato, tiras de bacon dourado na chapa, tomate e alface no pão com gergelim."
+        },
+        {
+          "nome": "Duplo da Chapa",
+          "preco": 34,
+          "detalhe": "Dois hambúrgueres de 110g, duplo cheddar, picles, cebola crua fina, tomate e molho especial."
+        },
+        {
+          "nome": "X-Egg Completo",
+          "preco": 27,
+          "detalhe": "Hambúrguer 130g, ovo caipira frito na chapa, queijo prato, alface, tomate e maionese verde."
+        },
+        {
+          "nome": "X-Tudo da Casa",
+          "preco": 36,
+          "detalhe": "Hambúrguer 150g, bacon, presunto, queijo prato, ovo, milho, salada fresca e molho da casa."
+        },
+        {
+          "nome": "X-Grão Vegetariano",
+          "preco": 28,
+          "detalhe": "Hambúrguer artesanal de grão-de-bico e ervas, queijo prato, rúcula, tomate e maionese de alho."
+        }
+      ]
+    },
+    {
+      "categoria": "prensados",
+      "rotulo": "Prensados",
+      "itens": [
+        {
+          "nome": "Misto Quente de Forma",
+          "preco": 14,
+          "detalhe": "Pão de forma artesanal tostado na manteiga com presunto magro e queijo prato derretido."
+        },
+        {
+          "nome": "Prensado de Frango com Requeijão",
+          "preco": 22,
+          "detalhe": "Frango desfiado temperado, requeijão cremoso, tomate picado e orégano no pão tostado."
+        },
+        {
+          "nome": "Bauru Tradicional",
+          "preco": 24,
+          "detalhe": "Rosbife fatiado fino, mistura de queijos derretidos, tomate e picles no pão francês crocante."
+        },
+        {
+          "nome": "Queijo Quente com Tomate Seco",
+          "preco": 19,
+          "detalhe": "Queijo minas padrão e muçarela derretidos com tomate seco e folhas de manjericão."
+        }
+      ]
+    },
+    {
+      "categoria": "combos",
+      "rotulo": "Combos",
+      "itens": [
+        {
+          "nome": "Combo X-Salada + Fritas + Refrigerante",
+          "preco": 38,
+          "detalhe": "X-Salada da Esquina, porção individual de batata frita e refrigerante lata 350 ml."
+        },
+        {
+          "nome": "Combo Prensado + Fritas + Chá Gelado",
+          "preco": 35,
+          "detalhe": "Prensado de Frango ou Bauru, batata frita individual, molho verde e chá gelado de limão."
+        },
+        {
+          "nome": "Combo Duplo + Anéis de Cebola + Suco",
+          "preco": 52,
+          "detalhe": "Duplo da Chapa, porção individual de anéis de cebola crocantes e suco natural de 400 ml."
+        }
+      ]
+    },
+    {
+      "categoria": "porcoes",
+      "rotulo": "Porções",
+      "itens": [
+        {
+          "nome": "Batata Frita Individual",
+          "preco": 15,
+          "detalhe": "Batata palito sequinha frita na hora com sal fino e ketchup artesanal."
+        },
+        {
+          "nome": "Batata Frita Grande para Dividir",
+          "preco": 28,
+          "detalhe": "Porção generosa para 2 ou 3 pessoas com dois potes de maionese da casa."
+        },
+        {
+          "nome": "Anéis de Cebola Empanados",
+          "preco": 22,
+          "detalhe": "Cebola fresca cortada na hora em massa leve e crocante, servida bem quente."
+        },
+        {
+          "nome": "Iscas de Frango Crocantes",
+          "preco": 34,
+          "detalhe": "Tiras de peito de frango empanadas na hora com limão e molho de ervas."
+        }
+      ]
+    },
+    {
+      "categoria": "bebidas",
+      "rotulo": "Sucos e Bebidas",
+      "itens": [
+        {
+          "nome": "Suco de Laranja Natural 400 ml",
+          "preco": 11,
+          "detalhe": "Espremido na hora, sem açúcar adicionado (açúcar ou gelo à parte)."
+        },
+        {
+          "nome": "Limonada com Hortelã 400 ml",
+          "preco": 10,
+          "detalhe": "Limão tahiti batido com gelo e folhas frescas de hortelã."
+        },
+        {
+          "nome": "Suco de Abacaxi com Hortelã 400 ml",
+          "preco": 12,
+          "detalhe": "Fruta fresca batida na hora, bem gelado."
+        },
+        {
+          "nome": "Chá Gelado com Limão 400 ml",
+          "preco": 10,
+          "detalhe": "Infusão diária de chá preto com limão siciliano e hortelã."
+        },
+        {
+          "nome": "Refrigerante Lata 350 ml",
+          "preco": 7,
+          "detalhe": "Cola, guaraná, laranja ou limão."
+        },
+        {
+          "nome": "Água Mineral 500 ml",
+          "preco": 5,
+          "detalhe": "Com gás ou sem gás."
+        }
+      ]
+    }
+  ],
+  "combosDestaque": [
+    {
+      "foto": "combo-prato.jpg",
+      "largura": 1400,
+      "altura": 956,
+      "nome": "Combo X-Salada + Fritas + Lata",
+      "preco": 38,
+      "detalhe": "O favorito do almoço rápido: lanche montado na hora, batata sequinha e bebida gelada.",
+      "alt": "Prato escuro com hambúrguer artesanal e porção de batatas fritas sobre mesa de madeira"
+    },
+    {
+      "foto": "prensado-cha.jpg",
+      "largura": 1400,
+      "altura": 933,
+      "nome": "Combo Prensado + Fritas + Chá Gelado",
+      "preco": 35,
+      "detalhe": "Pão prensado crocante, fritas individuais, maionese verde e chá gelado da casa.",
+      "alt": "Bandeja com sanduíche prensado cortado ao meio, batatas fritas, molho verde e copo de chá gelado com limão"
+    },
+    {
+      "foto": "x-bacon.jpg",
+      "largura": 1400,
+      "altura": 1400,
+      "nome": "X-Bacon Crocante da Esquina",
+      "preco": 29,
+      "detalhe": "Carne selada na chapa, bacon dourado na hora, queijo derretido e salada fresca.",
+      "alt": "Hambúrguer com bacon crocante, queijo derretido, tomate e alface no pão com gergelim"
+    }
+  ],
+  "balcao": {
+    "titulo": "Do almoço corrido ao lanche de sexta à noite.",
+    "textos": [
+      "Na Esquina 42 o cardápio foi pensado para todo mundo encontrar o que gosta sem esperar demais. Tem prato leve de prensado com salada, X-lanche completo na chapa e porção para dividir na mesa.",
+      "Nossa cozinha trabalha aberta para o salão, com ingredientes frescos repostos todo dia e atendimento direto no balcão ou nas mesas."
+    ]
+  },
+  "sucos": {
+    "titulo": "Suco natural espremido na hora.",
+    "texto": "Nada de polpa pronta ou concentrado. Laranja, limão, abacaxi e maracujá são preparados no momento do pedido, com opção sem açúcar.",
+    "combinacoes": [
+      { "nome": "Laranja puro 400 ml", "preco": 11 },
+      { "nome": "Laranja com acerola 400 ml", "preco": 13 },
+      { "nome": "Abacaxi com hortelã 400 ml", "preco": 12 },
+      { "nome": "Limonada suíça cremosa 400 ml", "preco": 12 }
+    ]
+  },
+  "porcoesDestaque": [
+    {
+      "foto": "aneis-cebola.jpg",
+      "largura": 1400,
+      "altura": 933,
+      "nome": "Anéis de Cebola Empanados",
+      "preco": 22,
+      "detalhe": "Crosta dourada e leve, servidos quentes no copo de inox.",
+      "alt": "Anéis de cebola empanados dourados servidos em recipiente de inox sobre mesa escura"
+    },
+    {
+      "foto": "batata-cesta.jpg",
+      "largura": 1400,
+      "altura": 933,
+      "nome": "Batata Frita com Ketchup da Casa",
+      "preco": 15,
+      "detalhe": "Corte firme, sequinha por fora e acompanhada de ketchup artesanal.",
+      "alt": "Porção de batatas fritas douradas no papel branco acompanhadas de pote de ketchup"
+    }
+  ],
+  "perguntas": [
+    {
+      "p": "Vocês entregam ou recebem pedido pelo site?",
+      "r": "Não. Este site apresenta nosso cardápio atualizado, horários e localização. O atendimento acontece presencialmente no balcão e nas mesas."
+    },
+    {
+      "p": "Como funciona o cardápio por QR Code nas mesas?",
+      "r": "Em cada mesa há um código QR que abre a versão leve do nosso cardápio no celular, onde você confere os preços e pode até somar a conta da mesa antes de chamar o atendente."
+    },
+    {
+      "p": "Vocês abrem no horário de almoço?",
+      "r": "Sim. Abrimos a partir das 11h de segunda a sexta, 11h30 aos sábados e 12h aos domingos, com atendimento contínuo até a noite."
+    },
+    {
+      "p": "Aceitam vale-refeição e vale-alimentação?",
+      "r": "Sim. Aceitamos Pix, dinheiro, débito, crédito e os principais cartões de vale-refeição e vale-alimentação."
+    }
+  ],
+  "descricaoFotos": {
+    "balcao": "Mesa de madeira clara vista de cima com hambúrguer no pão com gergelim, batatas fritas e tigela de salada fresca",
+    "suco": "Copo alto de suco natural de laranja com rodela da fruta sobre balcão iluminado",
+    "salao": "Salão iluminado da lanchonete durante o dia com mesas claras, cadeiras de madeira, sofás azul-petróleo e plantas"
+  }
+}

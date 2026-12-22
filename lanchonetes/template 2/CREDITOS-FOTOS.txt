@@ -1,0 +1,13 @@
+Fotografias utilizadas apenas para demonstração (Unsplash License - uso gratuito):
+
+- x-duplo.jpg: https://images.unsplash.com/photo-1568901346375-23c9450c58cd
+- x-bacon.jpg: https://images.unsplash.com/photo-1586190848861-99aa4a171e90
+- prensado-cha.jpg: https://images.unsplash.com/photo-1671083424699-6a594e587260
+- combo-prato.jpg: https://images.unsplash.com/photo-1695606392805-4af9439f0bcf
+- combo-almoco.jpg: https://images.unsplash.com/photo-1550949987-440138d6550e
+- aneis-cebola.jpg: https://images.unsplash.com/photo-1734774797087-b6435057a15e
+- batata-cesta.jpg: https://images.unsplash.com/photo-1491449347753-6b0223fb6931
+- suco-laranja.jpg: https://images.unsplash.com/photo-1600271886742-f049cd451bba
+- salao-dia.jpg: https://images.unsplash.com/photo-1537047902294-62a40c20a6ae
+
+No site publicado de cada cliente, substitua todas as imagens por fotos reais do estabelecimento.

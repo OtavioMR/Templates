@@ -1,0 +1,124 @@
+{
+  "aroeira": {
+    "computador": {
+      "largura": 1440,
+      "altura": 900
+    },
+    "computador-menor": {
+      "largura": 720,
+      "altura": 450
+    },
+    "celular": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "celular-menor": {
+      "largura": 488,
+      "altura": 875
+    },
+    "detalhe": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "detalhe-menor": {
+      "largura": 488,
+      "altura": 875
+    }
+  },
+  "exemplo-barbearia": {
+    "computador": {
+      "largura": 1440,
+      "altura": 900
+    },
+    "computador-menor": {
+      "largura": 720,
+      "altura": 450
+    },
+    "celular": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "celular-menor": {
+      "largura": 488,
+      "altura": 875
+    }
+  },
+  "jacaranda": {
+    "computador": {
+      "largura": 1440,
+      "altura": 900
+    },
+    "computador-menor": {
+      "largura": 720,
+      "altura": 450
+    },
+    "celular": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "celular-menor": {
+      "largura": 488,
+      "altura": 875
+    },
+    "detalhe": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "detalhe-menor": {
+      "largura": 488,
+      "altura": 875
+    }
+  },
+  "ponto-final": {
+    "computador": {
+      "largura": 1440,
+      "altura": 900
+    },
+    "computador-menor": {
+      "largura": 720,
+      "altura": 450
+    },
+    "celular": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "celular-menor": {
+      "largura": 488,
+      "altura": 875
+    },
+    "detalhe": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "detalhe-menor": {
+      "largura": 488,
+      "altura": 875
+    }
+  },
+  "regua": {
+    "computador": {
+      "largura": 1440,
+      "altura": 900
+    },
+    "computador-menor": {
+      "largura": 720,
+      "altura": 450
+    },
+    "celular": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "celular-menor": {
+      "largura": 488,
+      "altura": 875
+    },
+    "detalhe": {
+      "largura": 780,
+      "altura": 1400
+    },
+    "detalhe-menor": {
+      "largura": 488,
+      "altura": 875
+    }
+  }
+}

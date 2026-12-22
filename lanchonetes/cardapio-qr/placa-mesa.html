@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Placa de Mesa QR Code | Esquina 42</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Outfit:wght@700;800&display=swap">
+<style>
+  :root {
+    --petroleo: #0C3B47;
+    --laranja: #C44500;
+    --tinta: #0D1B1E;
+    --suave: #43565C;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 2rem 1rem;
+    background: #EEF4F6;
+    color: var(--tinta);
+    font-family: "DM Sans", system-ui, sans-serif;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .controles {
+    width: min(28rem, 100%);
+    background: #FFFFFF;
+    padding: 1.25rem;
+    border-radius: 8px;
+    border: 1px solid #D7E3E7;
+    display: grid;
+    gap: 0.85rem;
+  }
+  .controles label {
+    display: grid;
+    gap: 0.3rem;
+    font-weight: 700;
+    font-size: 0.9375rem;
+  }
+  .controles input {
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid #D7E3E7;
+    border-radius: 6px;
+    font: inherit;
+  }
+  .controles-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+  .btn {
+    min-height: 2.75rem;
+    padding: 0.5rem 1.25rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--petroleo);
+    color: #FFFFFF;
+    font: 700 1rem "DM Sans", sans-serif;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+  }
+  .btn-sec {
+    background: #EEF4F6;
+    color: var(--petroleo);
+  }
+  .placa {
+    width: 10.5cm;
+    min-height: 14.8cm;
+    background: #FFFFFF;
+    border-top: 10px solid var(--petroleo);
+    border-bottom: 6px solid var(--laranja);
+    border-radius: 6px;
+    padding: 1.1cm 0.9cm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    box-shadow: 0 12px 32px rgba(12, 59, 71, 0.12);
+  }
+  .marca {
+    font-family: "Outfit", sans-serif;
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--petroleo);
+    letter-spacing: -0.03em;
+    margin: 0;
+  }
+  .chamada {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--tinta);
+    margin: 0.45rem 0 0;
+  }
+  .qr-caixa {
+    width: 5.8cm;
+    height: 5.8cm;
+    border: 2px dashed var(--petroleo);
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+    padding: 0.75rem;
+    margin: 0.9rem 0;
+    color: var(--suave);
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .qr-caixa img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  .instrucao {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--suave);
+    max-width: 24ch;
+  }
+  .mesa-num {
+    margin-top: 0.75rem;
+    font-family: "Outfit", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--laranja);
+  }
+  .url-rodape {
+    margin: 0.5rem 0 0;
+    font-size: 0.85rem;
+    color: var(--suave);
+    word-break: break-all;
+  }
+  @media print {
+    body { background: #FFFFFF; padding: 0; }
+    .controles { display: none; }
+    .placa { box-shadow: none; border-radius: 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="controles">
+    <label>Nome da lanchonete
+      <input type="text" id="in-nome" value="Esquina 42">
+    </label>
+    <label>Número da mesa (opcional)
+      <input type="text" id="in-mesa" value="Mesa 04">
+    </label>
+    <label>Endereço curto exibido abaixo do QR
+      <input type="text" id="in-url" value="esquina42.com.br/cardapio">
+    </label>
+    <label>Carregar imagem do QR Code (PNG ou SVG)
+      <input type="file" id="in-qr" accept="image/*">
+    </label>
+    <div class="controles-botoes">
+      <button type="button" class="btn" onclick="window.print()">Imprimir placa A6</button>
+      <a class="btn btn-sec" href="index.html">Voltar ao cardápio</a>
+    </div>
+  </div>
+
+  <article class="placa" aria-label="Placa de mesa para impressão">
+    <div>
+      <p class="marca" id="out-nome">Esquina 42</p>
+      <p class="chamada">Cardápio digital da mesa</p>
+    </div>
+
+    <div class="qr-caixa" id="qr-caixa">
+      <span>Carregue aqui a imagem do QR Code gerada para o link publicado do cardápio.</span>
+    </div>
+
+    <div>
+      <p class="instrucao">Aponte a câmera do celular para ver pratos, preços e somar a conta da mesa.</p>
+      <p class="mesa-num" id="out-mesa">Mesa 04</p>
+      <p class="url-rodape" id="out-url">esquina42.com.br/cardapio</p>
+    </div>
+  </article>
+
+  <script>
+    const bind = (inId, outId) => {
+      document.getElementById(inId).addEventListener('input', e => {
+        document.getElementById(outId).textContent = e.target.value;
+      });
+    };
+    bind('in-nome', 'out-nome');
+    bind('in-mesa', 'out-mesa');
+    bind('in-url', 'out-url');
+    document.getElementById('in-qr').addEventListener('change', e => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const box = document.getElementById('qr-caixa');
+        box.style.borderStyle = 'solid';
+        box.innerHTML = `<img src="${reader.result}" alt="QR Code do cardápio digital">`;
+      };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html>

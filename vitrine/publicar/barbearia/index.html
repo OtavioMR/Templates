@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sites prontos para barbearia | Letreiro</title>
+<meta name="description" content="Modelos de site para barbearia, com preços, horário, endereço e WhatsApp. Veja cada um funcionando e escolha o que combina com a sua.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Letreiro">
+<meta property="og:title" content="Sites prontos para barbearia | Letreiro">
+<meta property="og:description" content="Modelos de site para barbearia, com preços, horário, endereço e WhatsApp. Veja cada um funcionando e escolha o que combina com a sua.">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7'/%3E%3Cpath fill='%23fff' d='M11 7h4.4v13.6H22V25H11z'/%3E%3C/svg%3E">
+<link rel="preload" href="../letras/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilo.css">
+<script>try { const t = localStorage.getItem('tema'); if (t === 'claro' || t === 'escuro') document.documentElement.dataset.tema = t; } catch {}</script>
+<script>
+addEventListener('pagereveal', async (e) => {
+  const de = e.viewTransition && window.navigation?.activation?.from?.url;
+  const cartao = de && document.querySelector('[data-modelo="' + CSS.escape(new URL(de).pathname.split('/').at(-2)) + '"]');
+  const nomear = (moldura, site) => { cartao.querySelector('.prato').style.viewTransitionName = moldura; cartao.querySelector('.tela').style.viewTransitionName = site; };
+  document.querySelectorAll('.prato, .tela').forEach((x) => { x.style.viewTransitionName = ''; });
+  if (cartao) { nomear('moldura', 'site'); await e.viewTransition.finished.catch(() => {}); nomear('', ''); }
+});
+</script>
+</head>
+<body id="inicio">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="../" translate="no">Letreiro</a>
+  <nav class="secoes" aria-label="Principal">
+    <a href="#modelos">Modelos</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#preco">Preço</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <button type="button" class="abre-tema" aria-expanded="false" aria-controls="aparencia" aria-label="Tema claro, escuro ou automático" title="Tema" hidden><svg data-icone="auto" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><svg data-icone="claro" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1.8v2.6M12 19.6v2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M1.8 12h2.6M19.6 12h2.6M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></svg><svg data-icone="escuro" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.4 8.4 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2z"/></svg></button>
+  <button type="button" class="botao verde" data-mensagem="Oi! Vi os sites para barbearia da Letreiro e quero saber mais."><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>WhatsApp</span></button>
+  <div class="painel" id="aparencia" hidden>
+    <fieldset>
+      <legend>Tema</legend>
+      <label><input type="radio" name="tema" value="auto" checked><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg><span>Automático <small>segue o aparelho</small></span></label>
+      <label><input type="radio" name="tema" value="claro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 1.8v2.6M12 19.6v2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M1.8 12h2.6M19.6 12h2.6M4.8 19.2l1.8-1.8M17.4 6.6l1.8-1.8"/></svg><span>Claro</span></label>
+      <label><input type="radio" name="tema" value="escuro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.4 8.4 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2z"/></svg><span>Escuro</span></label>
+    </fieldset>
+    <label class="liga"><input type="checkbox" name="previas" checked><span>Prévias em movimento</span></label>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="abertura" id="modelos" aria-labelledby="t-modelos">
+  <div class="chamada">
+    <h1 id="t-modelos">Sites prontos para barbearia</h1>
+    <p>Escolha um modelo. A gente coloca o nome, as fotos e os preços da sua barbearia e publica.</p>
+  </div>
+  <ul class="grade" data-colunas="2">
+  <li><a class="cartao" href="../barbearia/jacaranda/" data-modelo="jacaranda" style="--cor:#d8b36a;--tinta:#000">
+    <span class="prato"><span class="tela" data-filme-celular="../capas/jacaranda-filme-celular.mp4" data-filme-computador="../capas/jacaranda-filme-computador.mp4"><picture>
+      <source media="(max-width: 39.99rem)" srcset="../capas/jacaranda-celular-menor.webp 488w, ../capas/jacaranda-celular.webp 780w" sizes="90vw" width="780" height="1400">
+      <img src="../capas/jacaranda-computador.webp" srcset="../capas/jacaranda-computador-menor.webp 720w, ../capas/jacaranda-computador.webp 1440w" sizes="(min-width: 64rem) 42vw, (min-width: 48rem) 42vw, 88vw" width="1440" height="900" alt="Site do modelo Jacarandá" fetchpriority="high">
+    </picture></span></span>
+    <div class="legenda">
+      <h2 class="nome">Jacarandá</h2>
+      <b class="valor"><span class="falta" title="Valor ainda não cadastrado">R$&nbsp;000</span></b>
+      <span class="resumo">Pedido de horário</span>
+      <span class="mes">+ <span class="falta" title="Valor ainda não cadastrado">R$&nbsp;00</span> por mês</span>
+    </div>
+  </a></li>
+  <li><a class="cartao" href="../barbearia/ponto-final/" data-modelo="ponto-final" style="--cor:#4fd0b8;--tinta:#000">
+    <span class="prato"><span class="tela" data-filme-celular="../capas/ponto-final-filme-celular.mp4" data-filme-computador="../capas/ponto-final-filme-computador.mp4"><picture>
+      <source media="(max-width: 39.99rem)" srcset="../capas/ponto-final-celular-menor.webp 488w, ../capas/ponto-final-celular.webp 780w" sizes="90vw" width="780" height="1400">
+      <img src="../capas/ponto-final-computador.webp" srcset="../capas/ponto-final-computador-menor.webp 720w, ../capas/ponto-final-computador.webp 1440w" sizes="(min-width: 64rem) 42vw, (min-width: 48rem) 42vw, 88vw" width="1440" height="900" alt="Site do modelo Ponto Final">
+    </picture></span></span>
+    <div class="legenda">
+      <h2 class="nome">Ponto Final</h2>
+      <b class="valor"><span class="falta" title="Valor ainda não cadastrado">R$&nbsp;000</span></b>
+      <span class="resumo">Calcula o total</span>
+      <span class="mes">+ <span class="falta" title="Valor ainda não cadastrado">R$&nbsp;00</span> por mês</span>
+    </div>
+  </a></li>
+  <li><a class="cartao" href="../barbearia/regua/" data-modelo="regua" style="--cor:#ff5a0a;--tinta:#000">
+    <span class="prato"><span class="tela" data-filme-celular="../capas/regua-filme-celular.mp4" data-filme-computador="../capas/regua-filme-computador.mp4"><picture>
+      <source media="(max-width: 39.99rem)" srcset="../capas/regua-celular-menor.webp 488w, ../capas/regua-celular.webp 780w" sizes="90vw" width="780" height="1400">
+      <img src="../capas/regua-computador.webp" srcset="../capas/regua-computador-menor.webp 720w, ../capas/regua-computador.webp 1440w" sizes="(min-width: 64rem) 42vw, (min-width: 48rem) 42vw, 88vw" width="1440" height="900" alt="Site do modelo Régua">
+    </picture></span></span>
+    <div class="legenda">
+      <h2 class="nome">Régua</h2>
+      <b class="valor"><span class="falta" title="Valor ainda não cadastrado">R$&nbsp;000</span></b>
+      <span class="resumo">Com avaliações</span>
+      <span class="mes">+ <span class="falta" title="Valor ainda não cadastrado">R$&nbsp;00</span> por mês</span>
+    </div>
+  </a></li>
+  <li><a class="cartao" href="../barbearia/aroeira/" data-modelo="aroeira" style="--cor:#a9bbaa;--tinta:#000">
+    <span class="prato"><span class="tela" data-filme-celular="../capas/aroeira-filme-celular.mp4" data-filme-computador="../capas/aroeira-filme-computador.mp4"><picture>
+      <source media="(max-width: 39.99rem)" srcset="../capas/aroeira-celular-menor.webp 488w, ../capas/aroeira-celular.webp 780w" sizes="90vw" width="780" height="1400">
+      <img src="../capas/aroeira-computador.webp" srcset="../capas/aroeira-computador-menor.webp 720w, ../capas/aroeira-computador.webp 1440w" sizes="(min-width: 64rem) 42vw, (min-width: 48rem) 42vw, 88vw" width="1440" height="900" alt="Site do modelo Aroeira">
+    </picture></span></span>
+    <div class="legenda">
+      <h2 class="nome">Aroeira</h2>
+      <b class="valor"><span class="falta" title="Valor ainda não cadastrado">R$&nbsp;000</span></b>
+      <span class="resumo">Simples e direto</span>
+      <span class="mes">+ <span class="falta" title="Valor ainda não cadastrado">R$&nbsp;00</span> por mês</span>
+    </div>
+  </a></li>
+</ul>
+</section>
+
+<section class="muda" aria-labelledby="t-muda">
+  <div>
+    <h2 id="t-muda">Mesmo modelo, outra barbearia</h2>
+    <p>O modelo é só a base. Entram o seu nome, a sua cor, as suas fotos, os seus preços, a sua equipe e o seu endereço.</p>
+  </div>
+  <div class="par">
+    <figure style="--cor:#ff5a0a;--tinta:#000">
+    <span class="prato"><span class="tela"><picture>
+      <source media="(max-width: 39.99rem)" srcset="../capas/regua-celular-menor.webp 488w, ../capas/regua-celular.webp 780w" sizes="90vw" width="780" height="1400">
+      <img src="../capas/regua-computador.webp" srcset="../capas/regua-computador-menor.webp 720w, ../capas/regua-computador.webp 1440w" sizes="(min-width: 64rem) 27vw, (min-width: 40rem) 42vw, 88vw" width="1440" height="900" alt="O modelo: a mesma página com nome, cor e foto próprios" loading="lazy">
+    </picture></span></span>
+    <figcaption>O modelo</figcaption></figure>
+    <figure style="--cor:#3f9dff;--tinta:#000">
+    <span class="prato"><span class="tela"><picture>
+      <source media="(max-width: 39.99rem)" srcset="../capas/exemplo-barbearia-celular-menor.webp 488w, ../capas/exemplo-barbearia-celular.webp 780w" sizes="90vw" width="780" height="1400">
+      <img src="../capas/exemplo-barbearia-computador.webp" srcset="../capas/exemplo-barbearia-computador-menor.webp 720w, ../capas/exemplo-barbearia-computador.webp 1440w" sizes="(min-width: 64rem) 27vw, (min-width: 40rem) 42vw, 88vw" width="1440" height="900" alt="Personalizado: a mesma página com nome, cor e foto próprios" loading="lazy">
+    </picture></span></span>
+    <figcaption>Personalizado</figcaption></figure>
+  </div>
+</section>
+
+<section class="passos" id="como-funciona" aria-labelledby="t-passos">
+  <h2 id="t-passos">Como funciona</h2>
+  <p>Você resolve tudo pelo WhatsApp. A conversa abaixo é um exemplo.</p>
+  <ol>
+    <li>
+      <h3>Escolha o modelo</h3>
+      <p>Abra cada um no celular e veja qual tem a cara da sua barbearia.</p>
+      <div class="conversa">
+        <p class="cliente"><span class="so-leitor">Cliente: </span>Oi! Vi o modelo Régua, da Letreiro, e quero um site assim para a minha barbearia.</p>
+      </div>
+    </li>
+    <li>
+      <h3>Mande o que é seu</h3>
+      <p>Nome, fotos do lugar e dos cortes, preços, horário e endereço.</p>
+      <div class="conversa">
+        <p class="cliente"><span class="so-leitor">Cliente: </span><span class="anexos"><img src="../capas/conversa-1.webp" width="240" height="240" alt="" loading="lazy"><img src="../capas/conversa-2.webp" width="240" height="240" alt="" loading="lazy"><img src="../capas/conversa-3.webp" width="240" height="240" alt="" loading="lazy"></span>Barbearia do Beto, no Jardim Alvorada. Degradê 50, barba 40. Abre de terça a sábado.</p>
+      </div>
+    </li>
+    <li>
+      <h3>Confira antes de publicar</h3>
+      <p>A gente monta e manda para você olhar. Só vai para o ar depois do seu ok.</p>
+      <div class="conversa">
+        <p class="nos"><span class="so-leitor">Letreiro: </span>Beto, ficou assim. Olha no celular e me diz.</p>
+        <p class="cliente"><span class="so-leitor">Cliente: </span>Ficou a cara da barbearia. Pode publicar!</p>
+      </div>
+    </li>
+    <li>
+      <h3>Mudou o preço? Avise</h3>
+      <p>Você manda mensagem e a gente atualiza o site.</p>
+      <div class="conversa">
+        <p class="cliente"><span class="so-leitor">Cliente: </span>O degradê agora é 55.</p>
+        <p class="nos"><span class="so-leitor">Letreiro: </span>Pronto, já está no site.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<section class="custo" id="preco" aria-labelledby="t-preco">
+  <div>
+    <h2 id="t-preco">Quanto custa</h2>
+    <p>O valor é o mesmo para qualquer modelo.</p>
+  </div>
+  <dl>
+    <div>
+      <dt>Entrada</dt>
+      <dd class="valor"><span class="falta" title="Valor ainda não cadastrado">R$&nbsp;000</span></dd>
+      <dd class="quando">Uma vez só</dd>
+      <dd class="inclui"><span>Site montado com o que é seu</span><span>Publicação na internet</span></dd>
+    </div>
+    <div>
+      <dt>Mensalidade</dt>
+      <dd class="valor"><span class="falta" title="Valor ainda não cadastrado">R$&nbsp;00</span></dd>
+      <dd class="quando">Todo mês</dd>
+      <dd class="inclui"><span>Site no ar, com hospedagem</span><span>Pequenas mudanças, como preço, foto e horário</span></dd>
+    </div>
+  </dl>
+</section>
+
+<section class="duvidas" id="duvidas" aria-labelledby="t-duvidas">
+  <h2 id="t-duvidas">Dúvidas</h2>
+  <div>
+    <details><summary>Essas barbearias existem?</summary><p>Não. Os nomes, as pessoas, os preços e as avaliações são inventados para mostrar o modelo funcionando. No seu site entram os seus.</p></details>
+    <details><summary>Outra barbearia pode ter o mesmo modelo?</summary><p>Pode, mas o site dela não fica igual ao seu. Nome, cor, fotos e textos mudam em cada um.</p></details>
+    <details><summary>O cliente consegue marcar horário pelo site?</summary><p>No modelo Jacarandá, ele escolhe serviço, barbeiro, dia e hora, e o pedido chega pronto no seu WhatsApp. O horário só vale depois que você confirmar na conversa.</p></details>
+    <details><summary>Dá para receber pagamento pelo site?</summary><p>Não. O site mostra os preços, e o cliente paga na barbearia, como já faz hoje.</p></details>
+    <details><summary>Preciso de fotos profissionais?</summary><p>Não. Fotos de celular servem, com boa luz e bem de perto. Quem aparecer na foto precisa autorizar.</p></details>
+  </div>
+</section>
+
+<section class="escolha" aria-labelledby="t-fim">
+  <h2 id="t-fim">Já escolheu o seu?</h2>
+  <p>Toque no modelo. A mensagem já sai com o nome dele.</p>
+  <ul>
+    <li style="--cor:#d8b36a;--tinta:#000"><button type="button" class="escolher" data-mensagem="Oi! Vi o modelo Jacarandá, da Letreiro, e quero um site assim para a minha barbearia."><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Quero o Jacarandá</span></button></li>
+    <li style="--cor:#4fd0b8;--tinta:#000"><button type="button" class="escolher" data-mensagem="Oi! Vi o modelo Ponto Final, da Letreiro, e quero um site assim para a minha barbearia."><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Quero o Ponto Final</span></button></li>
+    <li style="--cor:#ff5a0a;--tinta:#000"><button type="button" class="escolher" data-mensagem="Oi! Vi o modelo Régua, da Letreiro, e quero um site assim para a minha barbearia."><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Quero o Régua</span></button></li>
+    <li style="--cor:#a9bbaa;--tinta:#000"><button type="button" class="escolher" data-mensagem="Oi! Vi o modelo Aroeira, da Letreiro, e quero um site assim para a minha barbearia."><svg class="icone" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Quero o Aroeira</span></button></li>
+  </ul>
+</section>
+</main>
+
+<footer class="rodape">
+  <p class="marca" translate="no">Letreiro</p>
+  <nav aria-label="Rodapé">
+    <a href="#modelos">Modelos</a>
+    <a href="#como-funciona">Como funciona</a>
+    <a href="#preco">Preço</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#inicio">Voltar ao topo</a>
+  </nav>
+  <p>As empresas dos modelos são inventadas. Nomes, pessoas, preços e avaliações servem de exemplo, e as fotos são de bancos gratuitos ou geradas por IA.</p>
+</footer>
+<a class="ao-topo" href="#inicio" aria-label="Voltar ao topo">Topo</a>
+<dialog id="aviso" aria-labelledby="aviso-t">
+  <h2 id="aviso-t">Falta o seu número</h2>
+  <p>Preencha "whatsapp" em conteudo/site.json. Este botão vai abrir a conversa com a mensagem:</p>
+  <p class="mensagem" id="aviso-msg"></p>
+  <form method="dialog"><button class="botao">Fechar</button></form>
+</dialog>
+<script src="../site.js" defer></script>
+</body>
+</html>

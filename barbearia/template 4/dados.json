@@ -1,0 +1,101 @@
+{
+  "demonstracao": true,
+  "nome": "Barbearia Ponto Final",
+  "nomeCurto": "Ponto Final",
+  "local": "Jardim das Lajes, São Paulo",
+  "descricaoGoogle": "Barbearia no Jardim das Lajes, São Paulo: degradê, risquinho, trança nagô, nevou e barba. Por ordem de chegada, em frente ao ponto final do ônibus.",
+  "site": "",
+  "abertura": {
+    "foto": "abertura",
+    "linha1": "Cabelo no ponto,",
+    "linha2": "no ponto final.",
+    "texto": "Degradê, risquinho, trança e barba. Sem hora marcada: desceu do ônibus, chegou."
+  },
+  "cortes": {
+    "titulo": "Qual vai ser?",
+    "botao": "Quero esse",
+    "lista": [
+      { "servico": "degrade", "foto": "degrade" },
+      { "servico": "risquinho", "foto": "risquinho" },
+      { "servico": "tranca", "foto": "tranca" },
+      { "servico": "nevou", "foto": "nevou" },
+      { "servico": "cor", "foto": "cor" },
+      { "servico": "barba", "foto": "barba" }
+    ]
+  },
+  "precos": {
+    "titulo": "Quanto fica?",
+    "texto": "Marca o que você quer e a conta sai na hora.",
+    "vazio": "Nada marcado ainda.",
+    "pagamento": "Paga no dia: Pix, dinheiro ou cartão.",
+    "lista": [
+      { "id": "degrade", "nome": "Degradê", "preco": 35, "detalhe": "Baixo, médio ou alto" },
+      { "id": "social", "nome": "Social", "preco": 30, "detalhe": "Na tesoura ou na máquina" },
+      { "id": "tranca", "nome": "Trança nagô", "preco": 70, "aPartir": true, "detalhe": "Depende do tamanho e do desenho" },
+      { "id": "nevou", "nome": "Nevou", "preco": 90, "aPartir": true, "detalhe": "Descolore e matiza" },
+      { "id": "cor", "nome": "Crespo na cor", "preco": 80, "aPartir": true, "detalhe": "A cor é você que escolhe" },
+      { "id": "barba", "nome": "Barba", "preco": 25, "detalhe": "Máquina e navalha" },
+      { "id": "pezinho", "nome": "Pezinho", "preco": 15, "detalhe": "Segura até o próximo corte" },
+      { "id": "risquinho", "nome": "Risquinho", "preco": 10, "detalhe": "Junto com o corte" },
+      { "id": "sobrancelha", "nome": "Sobrancelha", "preco": 10, "detalhe": "Na navalha" }
+    ]
+  },
+  "zap": {
+    "botao": "Chamar no zap",
+    "semPedido": "Salve! Vi no site. Como tá a fila agora?",
+    "comPedido": "Salve! Vi no site e quero fazer: {servicos}. {conta}. Como tá a fila agora?"
+  },
+  "equipe": {
+    "titulo": "Quem tá hoje?",
+    "lista": [
+      { "nome": "Biel", "sobre": "Degradê e risquinho", "foto": "biel", "dias": ["ter", "qua", "qui", "sex", "sab"] },
+      { "nome": "Marcão", "sobre": "Barba e social", "foto": "marcao", "dias": ["ter", "qua", "sex", "sab", "dom"] },
+      { "nome": "Tito", "sobre": "Trança, dread e nevou", "foto": "tito", "dias": ["qui", "sex", "sab", "dom"] }
+    ]
+  },
+  "historia": {
+    "titulo": "Começou na calçada.",
+    "antes": { "foto": "antes", "legenda": "Antes", "texto": "Uma cadeira dobrável, uma máquina e a extensão puxada da cozinha." },
+    "hoje": { "foto": "hoje", "legenda": "Hoje", "texto": "Três cadeiras, ventilador no talo e a mesma rua de sempre." }
+  },
+  "visite": {
+    "titulo": "Onde desce?",
+    "resposta": "No ponto final.",
+    "texto": "Atravessa a rua e procura a porta verde-água. É por ordem de chegada, que nem fila de ônibus."
+  },
+  "endereco": {
+    "rua": "Rua dos Varais, 210",
+    "bairro": "Jardim das Lajes",
+    "cidade": "São Paulo",
+    "uf": "SP"
+  },
+  "rodape": "Ponto final.",
+  "whatsapp": "",
+  "telefone": "",
+  "instagram": "",
+  "mapa": "",
+  "horario": {
+    "dom": ["09:00", "14:00"],
+    "seg": null,
+    "ter": ["10:00", "21:00"],
+    "qua": ["10:00", "21:00"],
+    "qui": ["10:00", "21:00"],
+    "sex": ["10:00", "21:00"],
+    "sab": ["08:00", "20:00"]
+  },
+  "fotos": {
+    "abertura": { "arquivo": "abertura.webp", "largura": 1400, "altura": 1767, "menor": { "arquivo": "abertura-800.webp", "largura": 800 }, "alt": "Homem de regata preta com trança nagô, degradê na lateral e tatuagem de tigre no braço" },
+    "degrade": { "arquivo": "corte-degrade.webp", "largura": 800, "altura": 1067, "alt": "Homem de perfil com degradê na lateral e barba aparada" },
+    "risquinho": { "arquivo": "corte-risquinho.webp", "largura": 800, "altura": 800, "alt": "Homem de óculos escuros com risquinho desenhado na lateral do cabelo" },
+    "tranca": { "arquivo": "corte-tranca.webp", "largura": 800, "altura": 960, "alt": "Homem de perfil com trança nagô, na frente de uma parede descascada" },
+    "nevou": { "arquivo": "corte-nevou.webp", "largura": 800, "altura": 960, "alt": "Barbeiro terminando o corte de um cliente de cabelo platinado" },
+    "cor": { "arquivo": "corte-crespo.webp", "largura": 800, "altura": 1067, "alt": "Homem com crespo alto pintado de laranja e degradê, na frente de uma parede azul" },
+    "barba": { "arquivo": "corte-barba.webp", "largura": 800, "altura": 800, "alt": "Homem na cadeira da barbearia com a barba cheia e contorno marcado" },
+    "biel": { "arquivo": "equipe-biel.webp", "largura": 900, "altura": 1125, "alt": "Biel, de bucket preto e óculos" },
+    "marcao": { "arquivo": "equipe-marcao.webp", "largura": 900, "altura": 1125, "alt": "Marcão, de barba cheia e camisa polo preta" },
+    "tito": { "arquivo": "equipe-tito.webp", "largura": 900, "altura": 1125, "alt": "Tito, de dreads compridos, fazendo o cabelo de um cliente na rua" },
+    "antes": { "arquivo": "antes.webp", "largura": 1000, "altura": 1248, "alt": "Foto em preto e branco: barbeiro cortando o cabelo de um cliente de chinelo, numa cadeira dobrável na calçada" },
+    "hoje": { "arquivo": "hoje.webp", "largura": 1400, "altura": 1049, "alt": "Barbeiro de bucket passando a máquina num cliente, com o ventilador de parede ligado atrás" },
+    "casas": { "arquivo": "casas.webp", "largura": 2000, "altura": 676, "menor": { "arquivo": "casas-1200.webp", "largura": 1200 }, "alt": "Casas de tijolo subindo o morro, com uma casa verde-água na frente" }
+  }
+}

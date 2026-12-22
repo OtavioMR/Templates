@@ -1,0 +1,27 @@
+{
+  "ramo": "barbearia",
+  "nome": "Régua",
+  "visivel": true,
+  "ordem": 3,
+  "pasta": "barbearia/template 3",
+  "cor": "#ff5a0a",
+  "resumo": "Com avaliações",
+  "frase": "Preto e laranja, letra grande e fotos em preto e branco.",
+  "ideal": "Para quem já tem boas avaliações e quer mostrar.",
+  "faz": [
+    "Avaliações dos seus clientes, com nota",
+    "Preços grandes, fáceis de ler",
+    "Fotos dos cortes logo no começo"
+  ],
+  "entrada": null,
+  "mensalidade": null,
+  "detalhe": {
+    "seletor": "#avaliacoes",
+    "legenda": "Avaliações"
+  },
+  "filme": [
+    { "ate": "#cortes", "espera": 1.2 },
+    { "ate": "#precos", "espera": 1.2 },
+    { "ate": "#avaliacoes", "espera": 1.8 }
+  ]
+}

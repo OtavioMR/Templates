@@ -1,0 +1,21 @@
+{
+  "rascunho": true,
+  "marca": "Letreiro",
+  "endereco": "",
+  "whatsapp": "",
+  "instagram": "",
+  "precos": {
+    "entrada": null,
+    "mensalidade": null
+  },
+  "inicio": {
+    "titulo": "Sites prontos para negócios de bairro",
+    "apresentacao": "Escolha um modelo e veja como ele fica no celular e no computador.",
+    "mensagem": "Oi! Vi os sites da {marca} e quero um para o meu negócio.",
+    "descricaoGoogle": "Modelos de site prontos para barbearias e outros negócios de bairro. Veja cada um funcionando antes de escolher.",
+    "fechamento": {
+      "titulo": "Não achou o seu ramo?",
+      "texto": "Diga no WhatsApp qual é o seu negócio."
+    }
+  }
+}

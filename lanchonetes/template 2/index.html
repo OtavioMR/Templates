@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Esquina 42 | Vila Clara, São Paulo</title>
+<meta name="description" content="Lanchonete Esquina 42 na Vila Clara, São Paulo. Cardápio completo com X-lanches, prensados, combos, porções e sucos naturais.">
+<meta name="theme-color" content="#0C3B47">
+<meta property="og:title" content="Esquina 42">
+<meta property="og:description" content="Lanchonete Esquina 42 na Vila Clara, São Paulo. Cardápio completo com X-lanches, prensados, combos, porções e sucos naturais.">
+<meta property="og:image" content="img/x-duplo.jpg">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230C3B47'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23E55A0A'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@700;800&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <a class="marca" href="#inicio" translate="no">Esquina 42</a>
+  <button type="button" class="abre-menu" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+  <nav id="menu-principal" aria-label="Principal">
+    <a href="#cardapio">Cardápio</a>
+    <a href="#combos">Combos</a>
+    <a href="#sucos">Sucos</a>
+    <a href="#onde">Onde fica</a>
+  </nav>
+  <button type="button" class="botao botao-petroleo botao-topo" data-aviso="whatsapp">Chamar no WhatsApp</button>
+  <div class="progresso-leitura" aria-hidden="true"><span id="progresso-barra"></span></div>
+</header>
+
+<main id="conteudo" tabindex="-1">
+
+  <section class="abertura claro" id="inicio" aria-labelledby="t-abertura">
+    <div class="abertura-bloco">
+      <div class="abertura-texto">
+        <h1 id="t-abertura">Lanche de chapa, suco natural e porção servida quente.</h1>
+        <p>Na Vila Clara, do almoço até a noite. Consulte o cardápio completo com busca rápida, confira o horário de hoje e venha para o balcão.</p>
+        <div class="abertura-acoes">
+          <a class="botao botao-laranja" href="#cardapio">Ver cardápio agora</a>
+          <p class="situacao texto-aux" id="situacao" hidden></p>
+        </div>
+      </div>
+      <div class="tira-fotos">
+        <figure class="moldura moldura-tira-1">
+          <img src="img/x-duplo.jpg" width="1400" height="1163" fetchpriority="high" alt="Hambúrguer duplo na chapa com queijo cheddar, molho da casa, picles, tomate e alface sobre tábua clara">
+        </figure>
+        <figure class="moldura moldura-tira-2">
+          <img src="img/prensado-cha.jpg" width="1400" height="933"  alt="Lanche prensado grelhado na chapa acompanhado de batata frita, molho verde e chá gelado com limão">
+        </figure>
+        <figure class="moldura moldura-tira-3">
+          <img src="img/suco-laranja.jpg" width="1200" height="1800"  alt="Copo alto de suco de laranja natural espremido na hora com rodela de fruta sobre o balcão">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cardapio nevoa" id="cardapio" aria-labelledby="t-cardapio">
+    <div class="container">
+      <div class="cardapio-topo">
+        <div>
+          <h2 id="t-cardapio">Cardápio direto</h2>
+          <p class="texto-aux">Pagamento em Pix, dinheiro, débito, crédito, vale-refeição e vale-alimentação.</p>
+        </div>
+        <div class="busca-wrap">
+          <label class="sr-only" for="campo-busca">Buscar no cardápio</label>
+          <input type="search" id="campo-busca" placeholder="Buscar lanche, suco ou ingrediente..." autocomplete="off">
+        </div>
+      </div>
+
+      <div class="abas" role="tablist" aria-label="Categorias do cardápio">
+        <button type="button" role="tab" aria-selected="true" aria-controls="lista-cardapio" data-categoria="todos">Todos</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="lista-cardapio" data-categoria="xlanches">X-Lanches</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="lista-cardapio" data-categoria="prensados">Prensados</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="lista-cardapio" data-categoria="combos">Combos</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="lista-cardapio" data-categoria="porcoes">Porções</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="lista-cardapio" data-categoria="bebidas">Sucos e Bebidas</button>
+      </div>
+
+      <div class="folha-cardapio" id="lista-cardapio" role="region" aria-live="polite">
+
+      <div class="grupo-cardapio" data-grupo="xlanches">
+        <h3>X-Lanches</h3>
+        <ul class="itens-cardapio">
+          <li data-busca="x-salada da esquina hambúrguer bovino 130g, queijo prato derretido, alface americana, tomate maduro e maionese da casa. x-lanches">
+            <div class="item-linha">
+              <span class="item-nome">X-Salada da Esquina</span>
+              <span class="item-preco">R$ 25</span>
+            </div>
+            <p class="texto-aux item-detalhe">Hambúrguer bovino 130g, queijo prato derretido, alface americana, tomate maduro e maionese da casa.</p>
+          </li>
+          <li data-busca="x-bacon crocante hambúrguer 130g, queijo prato, tiras de bacon dourado na chapa, tomate e alface no pão com gergelim. x-lanches">
+            <div class="item-linha">
+              <span class="item-nome">X-Bacon Crocante</span>
+              <span class="item-preco">R$ 29</span>
+            </div>
+            <p class="texto-aux item-detalhe">Hambúrguer 130g, queijo prato, tiras de bacon dourado na chapa, tomate e alface no pão com gergelim.</p>
+          </li>
+          <li data-busca="duplo da chapa dois hambúrgueres de 110g, duplo cheddar, picles, cebola crua fina, tomate e molho especial. x-lanches">
+            <div class="item-linha">
+              <span class="item-nome">Duplo da Chapa</span>
+              <span class="item-preco">R$ 34</span>
+            </div>
+            <p class="texto-aux item-detalhe">Dois hambúrgueres de 110g, duplo cheddar, picles, cebola crua fina, tomate e molho especial.</p>
+          </li>
+          <li data-busca="x-egg completo hambúrguer 130g, ovo caipira frito na chapa, queijo prato, alface, tomate e maionese verde. x-lanches">
+            <div class="item-linha">
+              <span class="item-nome">X-Egg Completo</span>
+              <span class="item-preco">R$ 27</span>
+            </div>
+            <p class="texto-aux item-detalhe">Hambúrguer 130g, ovo caipira frito na chapa, queijo prato, alface, tomate e maionese verde.</p>
+          </li>
+          <li data-busca="x-tudo da casa hambúrguer 150g, bacon, presunto, queijo prato, ovo, milho, salada fresca e molho da casa. x-lanches">
+            <div class="item-linha">
+              <span class="item-nome">X-Tudo da Casa</span>
+              <span class="item-preco">R$ 36</span>
+            </div>
+            <p class="texto-aux item-detalhe">Hambúrguer 150g, bacon, presunto, queijo prato, ovo, milho, salada fresca e molho da casa.</p>
+          </li>
+          <li data-busca="x-grão vegetariano hambúrguer artesanal de grão-de-bico e ervas, queijo prato, rúcula, tomate e maionese de alho. x-lanches">
+            <div class="item-linha">
+              <span class="item-nome">X-Grão Vegetariano</span>
+              <span class="item-preco">R$ 28</span>
+            </div>
+            <p class="texto-aux item-detalhe">Hambúrguer artesanal de grão-de-bico e ervas, queijo prato, rúcula, tomate e maionese de alho.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="prensados">
+        <h3>Prensados</h3>
+        <ul class="itens-cardapio">
+          <li data-busca="misto quente de forma pão de forma artesanal tostado na manteiga com presunto magro e queijo prato derretido. prensados">
+            <div class="item-linha">
+              <span class="item-nome">Misto Quente de Forma</span>
+              <span class="item-preco">R$ 14</span>
+            </div>
+            <p class="texto-aux item-detalhe">Pão de forma artesanal tostado na manteiga com presunto magro e queijo prato derretido.</p>
+          </li>
+          <li data-busca="prensado de frango com requeijão frango desfiado temperado, requeijão cremoso, tomate picado e orégano no pão tostado. prensados">
+            <div class="item-linha">
+              <span class="item-nome">Prensado de Frango com Requeijão</span>
+              <span class="item-preco">R$ 22</span>
+            </div>
+            <p class="texto-aux item-detalhe">Frango desfiado temperado, requeijão cremoso, tomate picado e orégano no pão tostado.</p>
+          </li>
+          <li data-busca="bauru tradicional rosbife fatiado fino, mistura de queijos derretidos, tomate e picles no pão francês crocante. prensados">
+            <div class="item-linha">
+              <span class="item-nome">Bauru Tradicional</span>
+              <span class="item-preco">R$ 24</span>
+            </div>
+            <p class="texto-aux item-detalhe">Rosbife fatiado fino, mistura de queijos derretidos, tomate e picles no pão francês crocante.</p>
+          </li>
+          <li data-busca="queijo quente com tomate seco queijo minas padrão e muçarela derretidos com tomate seco e folhas de manjericão. prensados">
+            <div class="item-linha">
+              <span class="item-nome">Queijo Quente com Tomate Seco</span>
+              <span class="item-preco">R$ 19</span>
+            </div>
+            <p class="texto-aux item-detalhe">Queijo minas padrão e muçarela derretidos com tomate seco e folhas de manjericão.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="combos">
+        <h3>Combos</h3>
+        <ul class="itens-cardapio">
+          <li data-busca="combo x-salada + fritas + refrigerante x-salada da esquina, porção individual de batata frita e refrigerante lata 350 ml. combos">
+            <div class="item-linha">
+              <span class="item-nome">Combo X-Salada + Fritas + Refrigerante</span>
+              <span class="item-preco">R$ 38</span>
+            </div>
+            <p class="texto-aux item-detalhe">X-Salada da Esquina, porção individual de batata frita e refrigerante lata 350 ml.</p>
+          </li>
+          <li data-busca="combo prensado + fritas + chá gelado prensado de frango ou bauru, batata frita individual, molho verde e chá gelado de limão. combos">
+            <div class="item-linha">
+              <span class="item-nome">Combo Prensado + Fritas + Chá Gelado</span>
+              <span class="item-preco">R$ 35</span>
+            </div>
+            <p class="texto-aux item-detalhe">Prensado de Frango ou Bauru, batata frita individual, molho verde e chá gelado de limão.</p>
+          </li>
+          <li data-busca="combo duplo + anéis de cebola + suco duplo da chapa, porção individual de anéis de cebola crocantes e suco natural de 400 ml. combos">
+            <div class="item-linha">
+              <span class="item-nome">Combo Duplo + Anéis de Cebola + Suco</span>
+              <span class="item-preco">R$ 52</span>
+            </div>
+            <p class="texto-aux item-detalhe">Duplo da Chapa, porção individual de anéis de cebola crocantes e suco natural de 400 ml.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="porcoes">
+        <h3>Porções</h3>
+        <ul class="itens-cardapio">
+          <li data-busca="batata frita individual batata palito sequinha frita na hora com sal fino e ketchup artesanal. porções">
+            <div class="item-linha">
+              <span class="item-nome">Batata Frita Individual</span>
+              <span class="item-preco">R$ 15</span>
+            </div>
+            <p class="texto-aux item-detalhe">Batata palito sequinha frita na hora com sal fino e ketchup artesanal.</p>
+          </li>
+          <li data-busca="batata frita grande para dividir porção generosa para 2 ou 3 pessoas com dois potes de maionese da casa. porções">
+            <div class="item-linha">
+              <span class="item-nome">Batata Frita Grande para Dividir</span>
+              <span class="item-preco">R$ 28</span>
+            </div>
+            <p class="texto-aux item-detalhe">Porção generosa para 2 ou 3 pessoas com dois potes de maionese da casa.</p>
+          </li>
+          <li data-busca="anéis de cebola empanados cebola fresca cortada na hora em massa leve e crocante, servida bem quente. porções">
+            <div class="item-linha">
+              <span class="item-nome">Anéis de Cebola Empanados</span>
+              <span class="item-preco">R$ 22</span>
+            </div>
+            <p class="texto-aux item-detalhe">Cebola fresca cortada na hora em massa leve e crocante, servida bem quente.</p>
+          </li>
+          <li data-busca="iscas de frango crocantes tiras de peito de frango empanadas na hora com limão e molho de ervas. porções">
+            <div class="item-linha">
+              <span class="item-nome">Iscas de Frango Crocantes</span>
+              <span class="item-preco">R$ 34</span>
+            </div>
+            <p class="texto-aux item-detalhe">Tiras de peito de frango empanadas na hora com limão e molho de ervas.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grupo-cardapio" data-grupo="bebidas">
+        <h3>Sucos e Bebidas</h3>
+        <ul class="itens-cardapio">
+          <li data-busca="suco de laranja natural 400 ml espremido na hora, sem açúcar adicionado (açúcar ou gelo à parte). sucos e bebidas">
+            <div class="item-linha">
+              <span class="item-nome">Suco de Laranja Natural 400 ml</span>
+              <span class="item-preco">R$ 11</span>
+            </div>
+            <p class="texto-aux item-detalhe">Espremido na hora, sem açúcar adicionado (açúcar ou gelo à parte).</p>
+          </li>
+          <li data-busca="limonada com hortelã 400 ml limão tahiti batido com gelo e folhas frescas de hortelã. sucos e bebidas">
+            <div class="item-linha">
+              <span class="item-nome">Limonada com Hortelã 400 ml</span>
+              <span class="item-preco">R$ 10</span>
+            </div>
+            <p class="texto-aux item-detalhe">Limão tahiti batido com gelo e folhas frescas de hortelã.</p>
+          </li>
+          <li data-busca="suco de abacaxi com hortelã 400 ml fruta fresca batida na hora, bem gelado. sucos e bebidas">
+            <div class="item-linha">
+              <span class="item-nome">Suco de Abacaxi com Hortelã 400 ml</span>
+              <span class="item-preco">R$ 12</span>
+            </div>
+            <p class="texto-aux item-detalhe">Fruta fresca batida na hora, bem gelado.</p>
+          </li>
+          <li data-busca="chá gelado com limão 400 ml infusão diária de chá preto com limão siciliano e hortelã. sucos e bebidas">
+            <div class="item-linha">
+              <span class="item-nome">Chá Gelado com Limão 400 ml</span>
+              <span class="item-preco">R$ 10</span>
+            </div>
+            <p class="texto-aux item-detalhe">Infusão diária de chá preto com limão siciliano e hortelã.</p>
+          </li>
+          <li data-busca="refrigerante lata 350 ml cola, guaraná, laranja ou limão. sucos e bebidas">
+            <div class="item-linha">
+              <span class="item-nome">Refrigerante Lata 350 ml</span>
+              <span class="item-preco">R$ 7</span>
+            </div>
+            <p class="texto-aux item-detalhe">Cola, guaraná, laranja ou limão.</p>
+          </li>
+          <li data-busca="água mineral 500 ml com gás ou sem gás. sucos e bebidas">
+            <div class="item-linha">
+              <span class="item-nome">Água Mineral 500 ml</span>
+              <span class="item-preco">R$ 5</span>
+            </div>
+            <p class="texto-aux item-detalhe">Com gás ou sem gás.</p>
+          </li>
+        </ul>
+      </div>
+        <div class="vazio-busca" id="vazio-busca" hidden>
+          <p>Nenhum item encontrado para essa busca.</p>
+          <button type="button" class="link-claro" id="limpar-busca">Limpar busca</button>
+        </div>
+      </div>
+
+      <div class="faixa-qr">
+        <div>
+          <h3>Está na mesa da lanchonete?</h3>
+          <p class="texto-aux">Abra a versão leve do cardápio digital feito para QR Code de mesa, com filtro rápido e calculadora de conta do grupo.</p>
+        </div>
+        <a class="botao botao-petroleo" href="../cardapio-qr/index.html">Abrir cardápio de mesa</a>
+      </div>
+
+      <div class="cardapio-aviso">
+        <p class="texto-aux">Os pedidos são feitos direto no balcão ou com a equipe no salão. Este site não recebe pedido online nem entrega.</p>
+        <button type="button" class="link-claro" data-aviso="whatsapp">Tirar dúvida no WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="combos petroleo" id="combos" aria-labelledby="t-combos">
+    <div class="container">
+      <div class="cabecalho-duplo">
+        <h2 id="t-combos">Combos que saem todo dia</h2>
+        <p>Opções montadas para o almoço ou para dividir à noite, sempre servidas quentes direto da chapa.</p>
+      </div>
+      <div class="grade-combos">
+        <article class="combo-item">
+          <div class="moldura moldura-combo">
+            <img src="img/combo-prato.jpg" width="1400" height="956" loading="lazy" alt="Prato escuro com hambúrguer artesanal e porção de batatas fritas sobre mesa de madeira">
+          </div>
+          <div class="combo-info">
+            <div class="item-linha">
+              <h3>Combo X-Salada + Fritas + Lata</h3>
+              <span class="item-preco preco-claro">R$ 38</span>
+            </div>
+            <p class="texto-aux">O favorito do almoço rápido: lanche montado na hora, batata sequinha e bebida gelada.</p>
+          </div>
+        </article>
+        <article class="combo-item">
+          <div class="moldura moldura-combo">
+            <img src="img/prensado-cha.jpg" width="1400" height="933" loading="lazy" alt="Bandeja com sanduíche prensado cortado ao meio, batatas fritas, molho verde e copo de chá gelado com limão">
+          </div>
+          <div class="combo-info">
+            <div class="item-linha">
+              <h3>Combo Prensado + Fritas + Chá Gelado</h3>
+              <span class="item-preco preco-claro">R$ 35</span>
+            </div>
+            <p class="texto-aux">Pão prensado crocante, fritas individuais, maionese verde e chá gelado da casa.</p>
+          </div>
+        </article>
+        <article class="combo-item">
+          <div class="moldura moldura-combo">
+            <img src="img/x-bacon.jpg" width="1400" height="1400" loading="lazy" alt="Hambúrguer com bacon crocante, queijo derretido, tomate e alface no pão com gergelim">
+          </div>
+          <div class="combo-info">
+            <div class="item-linha">
+              <h3>X-Bacon Crocante da Esquina</h3>
+              <span class="item-preco preco-claro">R$ 29</span>
+            </div>
+            <p class="texto-aux">Carne selada na chapa, bacon dourado na hora, queijo derretido e salada fresca.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="balcao claro" id="balcao" aria-labelledby="t-balcao">
+    <div class="container grade-balcao">
+      <figure class="moldura moldura-balcao">
+        <img src="img/combo-almoco.jpg" width="1400" height="1189" loading="lazy" alt="Mesa de madeira clara vista de cima com hambúrguer no pão com gergelim, batatas fritas e tigela de salada fresca">
+      </figure>
+      <div class="balcao-texto">
+        <h2 id="t-balcao">Do almoço corrido ao lanche de sexta à noite.</h2>
+        <p>Na Esquina 42 o cardápio foi pensado para todo mundo encontrar o que gosta sem esperar demais. Tem prato leve de prensado com salada, X-lanche completo na chapa e porção para dividir na mesa.</p>
+        <p>Nossa cozinha trabalha aberta para o salão, com ingredientes frescos repostos todo dia e atendimento direto no balcão ou nas mesas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sucos nevoa" id="sucos" aria-labelledby="t-sucos">
+    <div class="container grade-sucos">
+      <div class="sucos-texto">
+        <h2 id="t-sucos">Suco natural espremido na hora.</h2>
+        <p>Nada de polpa pronta ou concentrado. Laranja, limão, abacaxi e maracujá são preparados no momento do pedido, com opção sem açúcar.</p>
+        <ul class="lista-sucos">
+          <li>
+            <span>Laranja puro 400 ml</span>
+            <span class="item-preco">R$ 11</span>
+          </li>
+          <li>
+            <span>Laranja com acerola 400 ml</span>
+            <span class="item-preco">R$ 13</span>
+          </li>
+          <li>
+            <span>Abacaxi com hortelã 400 ml</span>
+            <span class="item-preco">R$ 12</span>
+          </li>
+          <li>
+            <span>Limonada suíça cremosa 400 ml</span>
+            <span class="item-preco">R$ 12</span>
+          </li>
+        </ul>
+      </div>
+      <figure class="moldura moldura-suco">
+        <img src="img/suco-laranja.jpg" width="1200" height="1800" loading="lazy" alt="Copo alto de suco natural de laranja com rodela da fruta sobre balcão iluminado">
+      </figure>
+    </div>
+  </section>
+
+  <section class="porcoes claro" id="porcoes" aria-labelledby="t-porcoes">
+    <div class="container">
+      <div class="cabecalho-duplo">
+        <h2 id="t-porcoes">Porções para a mesa</h2>
+        <p>Fritas na hora em óleo limpo para acompanhar o lanche ou dividir entre amigos.</p>
+      </div>
+      <div class="grade-porcoes">
+        <figure class="porcao-item">
+          <div class="moldura moldura-porcao">
+            <img src="img/aneis-cebola.jpg" width="1400" height="933" loading="lazy" alt="Anéis de cebola empanados dourados servidos em recipiente de inox sobre mesa escura">
+          </div>
+          <figcaption>
+            <div class="item-linha">
+              <h3>Anéis de Cebola Empanados</h3>
+              <span class="item-preco">R$ 22</span>
+            </div>
+            <p class="texto-aux">Crosta dourada e leve, servidos quentes no copo de inox.</p>
+          </figcaption>
+        </figure>
+        <figure class="porcao-item">
+          <div class="moldura moldura-porcao">
+            <img src="img/batata-cesta.jpg" width="1400" height="933" loading="lazy" alt="Porção de batatas fritas douradas no papel branco acompanhadas de pote de ketchup">
+          </div>
+          <figcaption>
+            <div class="item-linha">
+              <h3>Batata Frita com Ketchup da Casa</h3>
+              <span class="item-preco">R$ 15</span>
+            </div>
+            <p class="texto-aux">Corte firme, sequinha por fora e acompanhada de ketchup artesanal.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="duvidas nevoa" id="duvidas" aria-labelledby="t-duvidas">
+    <div class="container grade-duvidas">
+      <div>
+        <h2 id="t-duvidas">Antes de vir</h2>
+        <p class="texto-aux">Respostas diretas sobre atendimento presencial, cardápio na mesa e formas de pagamento.</p>
+      </div>
+      <div class="duvidas-lista">
+        <details>
+          <summary>Vocês entregam ou recebem pedido pelo site?</summary>
+          <p>Não. Este site apresenta nosso cardápio atualizado, horários e localização. O atendimento acontece presencialmente no balcão e nas mesas.</p>
+        </details>
+        <details>
+          <summary>Como funciona o cardápio por QR Code nas mesas?</summary>
+          <p>Em cada mesa há um código QR que abre a versão leve do nosso cardápio no celular, onde você confere os preços e pode até somar a conta da mesa antes de chamar o atendente.</p>
+        </details>
+        <details>
+          <summary>Vocês abrem no horário de almoço?</summary>
+          <p>Sim. Abrimos a partir das 11h de segunda a sexta, 11h30 aos sábados e 12h aos domingos, com atendimento contínuo até a noite.</p>
+        </details>
+        <details>
+          <summary>Aceitam vale-refeição e vale-alimentação?</summary>
+          <p>Sim. Aceitamos Pix, dinheiro, débito, crédito e os principais cartões de vale-refeição e vale-alimentação.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="onde petroleo" id="onde" aria-labelledby="t-onde">
+    <div class="container grade-onde-topo">
+      <div class="onde-endereco">
+        <h2 id="t-onde">Avenida das Palmeiras, 420</h2>
+        <p>Vila Clara, São Paulo. Esquina com a Rua dos Ipês, salão claro com janelas amplas e mesas internas.</p>
+        <div class="acoes-onde">
+          <button type="button" class="botao botao-laranja" data-aviso="mapa">Abrir no mapa</button>
+          <button type="button" class="link-escuro" id="copiar" data-texto="Avenida das Palmeiras, 420, Vila Clara, São Paulo - SP">Copiar endereço</button>
+        </div>
+        <p class="copiado texto-aux" role="status" id="copiado"></p>
+
+        <div class="onde-blocos">
+          <div>
+            <h3>Horário de funcionamento</h3>
+            <table>
+              <tbody>
+                <tr data-dia="seg"><th scope="row">Segunda</th><td>11h às 22h30</td></tr>
+                <tr data-dia="ter"><th scope="row">Terça</th><td>11h às 22h30</td></tr>
+                <tr data-dia="qua"><th scope="row">Quarta</th><td>11h às 22h30</td></tr>
+                <tr data-dia="qui"><th scope="row">Quinta</th><td>11h às 22h30</td></tr>
+                <tr data-dia="sex"><th scope="row">Sexta</th><td>11h às 23h30</td></tr>
+                <tr data-dia="sab"><th scope="row">Sábado</th><td>11h30 às 23h30</td></tr>
+                <tr data-dia="dom"><th scope="row">Domingo</th><td>12h às 21h30</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Contato</h3>
+            <div class="links-contato">
+              <button type="button" class="link-escuro" data-aviso="whatsapp">WhatsApp</button>
+              <button type="button" class="link-escuro" data-aviso="telefone">Telefone</button>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <figure class="moldura moldura-salao">
+        <img src="img/salao-dia.jpg" width="1400" height="1867" alt="Salão iluminado da lanchonete durante o dia com mesas claras, cadeiras de madeira, sofás azul-petróleo e plantas">
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape petroleo">
+  <div class="container">
+    <div class="rodape-linha">
+      <a class="marca marca-clara" href="#inicio" translate="no">Esquina 42</a>
+      <p class="texto-aux">Avenida das Palmeiras, 420, Vila Clara (São Paulo/SP)</p>
+    </div>
+    <p class="nota texto-aux">Site demonstrativo. A lanchonete, o endereço e os preços são fictícios, e as fotos são ilustrativas para demonstração.</p>
+  </div>
+</footer>
+
+<div class="barra-movel" id="barra" hidden>
+  <a class="botao botao-laranja" href="#cardapio">Cardápio</a>
+  <button type="button" class="botao botao-petroleo" data-aviso="whatsapp">WhatsApp</button>
+</div>
+
+<button type="button" class="voltar-topo" id="voltar-topo" aria-label="Voltar ao topo" title="Voltar ao topo">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<dialog id="aviso" aria-labelledby="aviso-t">
+  <h2 id="aviso-t">Site de demonstração</h2>
+  <p id="aviso-p"></p>
+  <form method="dialog"><button class="botao botao-petroleo">Voltar ao site</button></form>
+</dialog>
+
+<script type="application/json" id="horario">{"seg":["11:00","22:30"],"ter":["11:00","22:30"],"qua":["11:00","22:30"],"qui":["11:00","22:30"],"sex":["11:00","23:30"],"sab":["11:30","23:30"],"dom":["12:00","21:30"]}</script>
+<script src="site.js" defer></script>
+</body>
+</html>

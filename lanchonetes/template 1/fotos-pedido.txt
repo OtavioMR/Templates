@@ -1,0 +1,13 @@
+Use your image generation tool (Nano Banana) to create 9 photographs and save them into img/ with the exact file names below. Generate hero.jpg first and use it as the lighting and color reference for the remaining 8 images.
+
+Shared art direction: editorial photography of a modern Brazilian neighborhood smash burger diner. Dark seasoned cast-iron textures, warm wood counters, crisp directional tungsten side lighting, deep shadows, rich appetizing food contrast. Absolutely no text, letters, logos, signs, printed wrappers or watermarks.
+
+1. hero.jpg - 3:2. Double smash cheeseburger with crispy lacy beef edges, melted cheddar, crispy smoked bacon, toasted golden brioche bun on a rustic wooden board, warm dark background with subtle red ceramic accent far in bokeh.
+2. brasa-cebola.jpg - 16:10. Artisanal thick burger with caramelized onions, melted cheddar, purple lettuce on toasted bun over dark wood board against matte charcoal backdrop.
+3. classico-chapa.jpg - 4:5. Classic cheeseburger with melted cheddar dripping over seared patty, ripe tomato, crisp lettuce on glossy brioche bun over dark slatted wood surface.
+4. frango-crocante.jpg - 4:5. Extra-crispy golden fried chicken sandwich with purple cabbage slaw and pickles on sesame bun resting on a brushed stainless tray.
+5. chapa.jpg - 3:2. Action culinary photo of burger patties sizzling on a steaming hot stainless flat-top griddle with toasted brioche buns lined up on the side and cook's hand reaching with a spatula.
+6. batata.jpg - 3:2. Crispy golden rustic french fries dusted with smoky red paprika served on a matte black ceramic plate over a dark wooden table.
+7. milkshake.jpg - 2:3. Thick chocolate milkshake in a classic glass mug with whipped cream, dripping dark chocolate and dusted cocoa powder against a dark background.
+8. equipe.jpg - 2:3. Candid natural portrait of a smiling Brazilian cook in a clean red t-shirt and dark charcoal apron preparing ingredients behind a wooden burger diner counter, no text or logos on clothing.
+9. salao.jpg - 3:2. Modern welcoming burger house dining room with dark wood tables, black booth seating and warm ambient evening lighting, no readable signs or text.
